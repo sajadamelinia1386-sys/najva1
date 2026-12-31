@@ -1,0 +1,532 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+    --background: #101d17;
+    --surface: #192a21;
+    --surface-light: #22382b;
+    --primary: #a6c48a;
+    --primary-dark: #64834d;
+    --text: #f0eadb;
+    --muted: #a9b3a5;
+    --border: #34483a;
+    --shadow: rgba(0, 0, 0, 0.3);
+    --success: #a6c48a;
+    --error: #e48686;
+}
+
+body.light-mode {
+    --background: #edf0e3;
+    --surface: #ffffff;
+    --surface-light: #e0e9d5;
+    --primary: #52713c;
+    --primary-dark: #405c30;
+    --text: #243323;
+    --muted: #66715e;
+    --border: #cbd8c2;
+    --shadow: rgba(45, 65, 40, 0.12);
+    --success: #52713c;
+    --error: #a94343;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: var(--background);
+    color: var(--text);
+    font-family: 'Vazirmatn', Tahoma, sans-serif;
+    transition: background 0.3s, color 0.3s;
+}
+
+button,
+input,
+select,
+textarea {
+    font-family: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* سربرگ */
+
+.site-header {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 22px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    border-bottom: 1px solid var(--border);
+}
+
+.logo h1 {
+    color: var(--primary);
+    font-size: 32px;
+    font-weight: 800;
+}
+
+.logo p {
+    color: var(--muted);
+    font-size: 12px;
+    margin-top: 3px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 24px;
+}
+
+nav a {
+    color: var(--muted);
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+nav a:hover,
+nav a.active {
+    color: var(--primary);
+}
+
+.theme-button {
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    background: var(--surface);
+    color: var(--primary);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    font-size: 21px;
+}
+
+/* محتوای اصلی */
+
+.contact-container {
+    width: min(92%, 650px);
+    margin: 0 auto;
+    padding: 55px 0;
+}
+
+.contact-intro {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.contact-intro span {
+    color: var(--primary);
+    font-size: 14px;
+}
+
+.contact-intro h2 {
+    font-size: clamp(24px, 5vw, 36px);
+    font-weight: 800;
+    margin: 12px 0;
+}
+
+.contact-intro p {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 2;
+}
+
+/* کارت های معرفی */
+
+.contact-info {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.info-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 22px;
+    transition: 0.25s;
+}
+
+.info-card:hover {
+    border-color: var(--primary);
+    transform: translateY(-3px);
+}
+
+.info-icon {
+    display: block;
+    color: var(--primary);
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.info-card h3 {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.info-card p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+/* فرم ارتباط */
+
+.contact-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 24px;
+    padding: 30px;
+    box-shadow: 0 15px 40px var(--shadow);
+}
+
+.form-heading {
+    margin-bottom: 28px;
+}
+
+.form-heading h2 {
+    font-size: 23px;
+    margin-bottom: 8px;
+}
+
+.form-heading p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    background: var(--background);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 13px 15px;
+    font-size: 14px;
+    outline: none;
+    transition: 0.2s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px var(--shadow);
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: var(--muted);
+}
+
+.form-group select option {
+    background: var(--surface);
+    color: var(--text);
+}
+
+.form-group textarea {
+    min-height: 150px;
+    resize: vertical;
+    line-height: 1.9;
+}
+
+#contactEmail {
+    direction: ltr;
+    text-align: left;
+}
+
+.character-count {
+    color: var(--muted);
+    font-size: 12px;
+    text-align: left;
+}
+
+.submit-button {
+    width: 100%;
+    padding: 14px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    background: var(--primary);
+    color: var(--background);
+    border: none;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: 700;
+    transition: 0.25s;
+}
+
+.submit-button:hover {
+    background: var(--primary-dark);
+    color: white;
+    transform: translateY(-2px);
+}
+
+.form-message {
+    margin-top: 16px;
+    padding: 13px;
+    border-radius: 12px;
+    text-align: center;
+    font-size: 13px;
+}
+
+.form-message.success {
+    background: var(--surface-light);
+    color: var(--success);
+    border: 1px solid var(--success);
+}
+
+.form-message.error {
+    background: var(--surface-light);
+    color: var(--error);
+    border: 1px solid var(--error);
+}
+
+.form-message[hidden] {
+    display: none;
+}
+
+/* تلگرام */
+
+.telegram-card {
+    margin-top: 30px;
+    padding: 30px 20px;
+    text-align: center;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 22px;
+}
+
+.telegram-icon {
+    width: 55px;
+    height: 55px;
+    display: grid;
+    place-items: center;
+    margin: 0 auto 15px;
+    border-radius: 50%;
+    background: var(--surface-light);
+    color: var(--primary);
+    font-size: 28px;
+}
+
+.telegram-card h2 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.telegram-card p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 2;
+    margin-bottom: 20px;
+}
+
+.telegram-card a {
+    display: inline-block;
+    padding: 10px 22px;
+    border: 1px solid var(--primary);
+    border-radius: 12px;
+    color: var(--primary);
+    font-size: 14px;
+    transition: 0.25s;
+}
+
+.telegram-card a:hover {
+    background: var(--primary);
+    color: var(--background);
+}
+
+.contact-note {
+    margin-top: 20px;
+    text-align: center;
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+footer {
+    padding: 25px 15px;
+    text-align: center;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 2;
+}
+
+/* نمایش در موبایل */
+
+@media (max-width: 650px) {
+
+    .site-header {
+        padding: 18px 15px;
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+    .logo {
+        flex: 1;
+    }
+
+    .logo h1 {
+        font-size: 27px;
+    }
+
+    nav {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .contact-container {
+        padding: 35px 0;
+    }
+
+    .contact-card {
+        padding: 22px 18px;
+        border-radius: 20px;
+    }
+
+    .info-card {
+        padding: 16px;
+    }
+}
+
+@media (max-width: 380px) {
+    .contact-info {
+        grid-template-columns: 1fr;
+    }
+}
+/* ==================================
+   DUMMY TEAHOUSE
+   یکدست سازی رنگ حالت روز
+================================== */
+
+body.light-mode {
+    --background: #e9e1ce;
+    --surface: #e9e1ce;
+    --surface-light: #e9e1ce;
+    --text: #344b35;
+    --muted: #68745d;
+    --border: #c9c2aa;
+    --shadow: rgba(65, 75, 48, 0.10);
+}
+
+/* حذف زمینه سفید در حالت روز */
+
+body.light-mode .info-card,
+body.light-mode .contact-card,
+body.light-mode .telegram-card,
+body.light-mode .theme-button,
+body.light-mode .form-group input,
+body.light-mode .form-group select,
+body.light-mode .form-group textarea,
+body.light-mode .telegram-icon {
+    background-color: #e9e1ce;
+}
+
+/* زمینه ملایم تر برای قسمت های داخلی */
+
+body.light-mode .submit-button {
+    background-color: #52713c;
+    color: #fffaf0;
+}
+
+body.light-mode .form-message.success {
+    background-color: #dce5cd;
+}
+
+body.light-mode .form-message.error {
+    background-color: #efdfcf;
+}
+/* ==================================
+   DUMMY TEAHOUSE - LOGO
+================================== */
+
+.logo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    min-width: 125px;
+    line-height: 1;
+}
+
+.logo-leaf {
+    font-size: 21px;
+    display: block;
+}
+
+.logo h1 {
+    margin: 0;
+    padding: 0;
+    color: var(--primary);
+    font-size: 35px;
+    font-weight: normal;
+    line-height: 1.25;
+    direction: ltr;
+}
+
+.logo-subtitle {
+    color: var(--text);
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    direction: ltr;
+    padding-left: 3px;
+}
+
+/* اندازه لوگو در موبایل */
+
+@media (max-width: 650px) {
+    .logo {
+        flex: 1;
+        align-items: flex-start;
+    }
+
+    .logo h1 {
+        font-size: 29px;
+    }
+
+    .logo-leaf {
+        font-size: 18px;
+        margin-left: 38px;
+    }
+
+    .logo-subtitle {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+}

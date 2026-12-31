@@ -1,0 +1,826 @@
+/* ================================= */
+/* DUMMY TEAHOUSE                    */
+/* WRITINGS PAGE - HEADER & THEME    */
+/* ================================= */
+
+
+/* ------------------------------- */
+/* متغیرهای حالت شب                 */
+/* ------------------------------- */
+
+body.dummy-writings-page {
+
+    --dummy-bg: #20382a;
+    --dummy-header-bg: #192e22;
+    --dummy-surface: #192d22;
+    --dummy-surface-hover: #263e2b;
+    --dummy-text: #eee9d5;
+    --dummy-muted: #a5aa90;
+    --dummy-gold: #c4a56a;
+    --dummy-border: #3a4d38;
+
+    background-color: var(--dummy-bg);
+    color: var(--dummy-text);
+
+    margin: 0;
+    min-height: 100vh;
+}
+
+
+/* جلوگیری از اسکرول افقی کل صفحه */
+
+html,
+body.dummy-writings-page {
+
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+
+/* ------------------------------- */
+/* سربرگ اختصاصی Dummy              */
+/* ------------------------------- */
+
+body.dummy-writings-page .dummy-header {
+
+    width: 100%;
+    min-height: 86px;
+
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+
+    align-items: center;
+    gap: 35px;
+
+    padding: 12px 5%;
+
+    position: relative;
+    z-index: 100;
+
+    direction: rtl;
+
+    box-sizing: border-box;
+
+    background: var(--dummy-header-bg);
+
+    border-bottom: 1px solid var(--dummy-border);
+}
+
+
+/* لوگوی اصلی */
+
+.dummy-header .dummy-logo {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 9px;
+
+    text-decoration: none;
+
+    direction: ltr;
+
+    white-space: nowrap;
+}
+
+.dummy-header .dummy-leaf {
+
+    font-size: 28px;
+    line-height: 1;
+}
+
+.dummy-header .dummy-brand {
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    line-height: 1.3;
+}
+
+.dummy-header .dummy-name {
+
+    color: var(--dummy-gold);
+
+    font-size: 29px;
+
+    font-weight: normal;
+
+    white-space: nowrap;
+}
+
+.dummy-header .dummy-subtitle {
+
+    color: var(--dummy-muted);
+
+    font-size: 9px;
+
+    letter-spacing: 3px;
+
+    direction: ltr;
+
+    margin-top: 2px;
+}
+
+
+/* ------------------------------- */
+/* منوی بالای سایت                   */
+/* ------------------------------- */
+
+.dummy-header .dummy-nav {
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 30px;
+
+    min-width: 0;
+
+    flex-wrap: wrap;
+
+    position: static;
+
+    width: auto;
+
+    padding: 0;
+
+    margin: 0;
+
+    background: transparent;
+
+    border: none;
+
+    box-shadow: none;
+}
+
+.dummy-header .dummy-nav a {
+
+    display: inline-block;
+
+    position: relative;
+
+    color: var(--dummy-muted);
+
+    text-decoration: none;
+
+    font-size: 14px;
+
+    white-space: nowrap;
+
+    padding: 10px 2px;
+
+    transition: color 0.25s ease;
+}
+
+.dummy-header .dummy-nav a:hover {
+
+    color: var(--dummy-gold);
+}
+
+.dummy-header .dummy-nav a.dummy-active {
+
+    color: var(--dummy-gold);
+
+    font-weight: bold;
+}
+
+
+/* خط زیر صفحه فعال */
+
+.dummy-header .dummy-nav a.dummy-active::after {
+
+    content: "";
+
+    position: absolute;
+
+    width: 24px;
+    height: 2px;
+
+    background: var(--dummy-gold);
+
+    bottom: 2px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    border-radius: 5px;
+}
+
+
+/* ------------------------------- */
+/* دکمه تغییر حالت شب و روز          */
+/* ------------------------------- */
+
+.dummy-header .dummy-theme-btn {
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 44px;
+    height: 44px;
+
+    min-width: 44px;
+
+    padding: 0;
+
+    margin: 0;
+
+    background: var(--dummy-surface);
+
+    color: var(--dummy-gold);
+
+    border: 1px solid var(--dummy-border);
+
+    border-radius: 50%;
+
+    font-size: 23px;
+
+    line-height: 1;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+.dummy-header .dummy-theme-btn:hover {
+
+    background: var(--dummy-surface-hover);
+
+    transform: rotate(15deg);
+}
+
+.dummy-header .dummy-theme-btn:focus-visible {
+
+    outline: 2px solid var(--dummy-gold);
+
+    outline-offset: 4px;
+}
+
+
+/* ------------------------------- */
+/* محتوای اصلی دل‌نوشته‌ها            */
+/* ------------------------------- */
+
+.dummy-writings-page .writings-page {
+
+    max-width: 1120px;
+
+    width: 100%;
+
+    margin: 0 auto;
+
+    padding: 0 24px 70px;
+
+    box-sizing: border-box;
+}
+
+.dummy-writings-page .writings-hero {
+
+    text-align: center;
+}
+
+
+/* جستجو و نوشته اتفاقی */
+
+.dummy-writings-page .writings-tools {
+
+    max-width: 760px;
+
+    width: 100%;
+
+    margin-right: auto;
+    margin-left: auto;
+
+    box-sizing: border-box;
+}
+
+
+/* کارت‌های دل‌نوشته */
+
+.dummy-writings-page .writings-grid {
+
+    width: 100%;
+
+    min-width: 0;
+
+    box-sizing: border-box;
+}
+
+
+/* جلوگیری از بیرون‌زدگی متن کارت‌ها */
+
+.dummy-writings-page .writings-grid > * {
+
+    min-width: 0;
+
+    overflow-wrap: anywhere;
+}
+
+
+/* ------------------------------- */
+/* حالت روز - رنگ‌های اختصاصی Dummy  */
+/* ------------------------------- */
+
+body.dummy-writings-page.dummy-light {
+
+    --dummy-bg: #e9e1ce;
+    --dummy-header-bg: #e9e1ce;
+    --dummy-surface: #eee5cf;
+    --dummy-surface-hover: #e1d5b8;
+    --dummy-text: #28382b;
+    --dummy-muted: #5d654e;
+    --dummy-gold: #87682f;
+    --dummy-border: #c9ba96;
+
+    background: var(--dummy-bg) !important;
+
+    color: var(--dummy-text) !important;
+}
+
+
+/* سربرگ در حالت روز */
+
+.dummy-writings-page.dummy-light .dummy-header {
+
+    background: var(--dummy-header-bg);
+
+    border-bottom-color: var(--dummy-border);
+}
+
+
+/* محتوای اصلی در حالت روز */
+
+.dummy-writings-page.dummy-light .writings-page {
+
+    background: var(--dummy-bg);
+
+    color: var(--dummy-text);
+}
+
+
+/* عنوان اصلی */
+
+.dummy-writings-page.dummy-light .writings-hero h1 {
+
+    color: var(--dummy-text);
+}
+
+
+/* متن معرفی */
+
+.dummy-writings-page.dummy-light .writings-hero p {
+
+    color: var(--dummy-muted);
+}
+
+
+/* عنوان کوچک و تزئینات */
+
+.dummy-writings-page.dummy-light .hero-small-title,
+.dummy-writings-page.dummy-light .hero-ornament,
+.dummy-writings-page.dummy-light .info-decoration,
+.dummy-writings-page.dummy-light .ending-ornament {
+
+    color: var(--dummy-gold);
+}
+
+
+/* کادر جستجو */
+
+.dummy-writings-page.dummy-light .search-wrapper {
+
+    background: var(--dummy-surface);
+
+    color: var(--dummy-gold);
+
+    border-color: var(--dummy-border);
+}
+
+.dummy-writings-page.dummy-light #searchInput {
+
+    background: transparent;
+
+    color: var(--dummy-text);
+
+    border: none;
+}
+
+.dummy-writings-page.dummy-light #searchInput::placeholder {
+
+    color: var(--dummy-muted);
+}
+
+
+/* دکمه نوشته اتفاقی */
+
+.dummy-writings-page.dummy-light .random-button {
+
+    background: var(--dummy-surface);
+
+    color: var(--dummy-gold);
+
+    border-color: var(--dummy-border);
+}
+
+.dummy-writings-page.dummy-light .random-button:hover {
+
+    background: var(--dummy-surface-hover);
+}
+
+
+/* تعداد نوشته‌ها */
+
+.dummy-writings-page.dummy-light .writings-info {
+
+    color: var(--dummy-muted);
+}
+
+
+/* کارت‌های تولیدشده داخل بخش دل‌نوشته‌ها */
+
+.dummy-writings-page.dummy-light .writings-grid > * {
+
+    background: var(--dummy-surface);
+
+    color: var(--dummy-text);
+
+    border-color: var(--dummy-border);
+}
+
+
+/* متن داخل کارت‌ها */
+
+.dummy-writings-page.dummy-light .writings-grid p {
+
+    color: var(--dummy-text);
+}
+
+
+/* پنجره نمایش نوشته */
+
+.dummy-writings-page.dummy-light .writing-dialog {
+
+    background: var(--dummy-surface);
+
+    color: var(--dummy-text);
+
+    border-color: var(--dummy-border);
+}
+
+.dummy-writings-page.dummy-light .writing-dialog p {
+
+    color: var(--dummy-text);
+}
+
+.dummy-writings-page.dummy-light .dialog-decoration,
+.dummy-writings-page.dummy-light #dialogAuthor {
+
+    color: var(--dummy-gold);
+}
+
+
+/* دکمه بستن پنجره */
+
+.dummy-writings-page.dummy-light .dialog-close {
+
+    color: var(--dummy-text);
+}
+
+
+/* بخش انتهایی */
+
+.dummy-writings-page.dummy-light .writings-ending {
+
+    color: var(--dummy-muted);
+}
+
+
+/* پاورقی */
+
+.dummy-writings-page.dummy-light .site-footer {
+
+    background: var(--dummy-header-bg);
+
+    color: var(--dummy-muted);
+
+    border-color: var(--dummy-border);
+}
+
+.dummy-writings-page.dummy-light .site-footer a,
+.dummy-writings-page.dummy-light .footer-logo {
+
+    color: var(--dummy-gold);
+}
+
+
+/* حالت نبود نتیجه */
+
+.dummy-writings-page.dummy-light .empty-state {
+
+    color: var(--dummy-text);
+}
+
+.dummy-writings-page.dummy-light .empty-state p {
+
+    color: var(--dummy-muted);
+}
+
+
+/* ------------------------------- */
+/* سازگاری با صفحه تبلت             */
+/* ------------------------------- */
+
+@media (max-width: 900px) {
+
+    body.dummy-writings-page .dummy-header {
+
+        gap: 18px;
+
+        padding: 12px 24px;
+    }
+
+    .dummy-header .dummy-nav {
+
+        gap: 17px;
+    }
+
+    .dummy-header .dummy-nav a {
+
+        font-size: 13px;
+    }
+}
+
+
+/* ------------------------------- */
+/* سازگاری با موبایل                 */
+/* ------------------------------- */
+
+@media (max-width: 700px) {
+
+    body.dummy-writings-page .dummy-header {
+
+        grid-template-columns: 1fr auto;
+
+        gap: 12px;
+
+        padding: 12px 18px;
+    }
+
+    .dummy-header .dummy-logo {
+
+        justify-self: start;
+    }
+
+    .dummy-header .dummy-theme-btn {
+
+        justify-self: end;
+
+        width: 40px;
+        height: 40px;
+
+        min-width: 40px;
+    }
+
+    .dummy-header .dummy-nav {
+
+        grid-column: 1 / -1;
+
+        grid-row: 2;
+
+        justify-content: center;
+
+        gap: 8px 16px;
+
+        width: 100%;
+    }
+
+    .dummy-header .dummy-nav a {
+
+        font-size: 12px;
+
+        padding: 7px 1px;
+    }
+
+    .dummy-writings-page .writings-page {
+
+        padding-right: 16px;
+
+        padding-left: 16px;
+    }
+
+    .dummy-header .dummy-name {
+
+        font-size: 25px;
+    }
+
+    .dummy-header .dummy-leaf {
+
+        font-size: 24px;
+    }
+}
+
+
+/* ------------------------------- */
+/* سازگاری با صفحه‌های خیلی کوچک     */
+/* ------------------------------- */
+
+@media (max-width: 360px) {
+
+    .dummy-header .dummy-nav {
+
+        gap: 5px 10px;
+    }
+
+    .dummy-header .dummy-nav a {
+
+        font-size: 11px;
+    }
+
+    .dummy-header .dummy-name {
+
+        font-size: 22px;
+    }
+}
+/* مخفی کردن سربرگ‌های قدیمی در این صفحه */
+
+body.dummy-writings-page > header:not(.dummy-header),
+body.dummy-writings-page > nav:not(.dummy-nav),
+body.dummy-writings-page > .navbar,
+body.dummy-writings-page > .site-header,
+body.dummy-writings-page > .main-header,
+body.dummy-writings-page > .topbar,
+body.dummy-writings-page > .header {
+
+    display: none !important;
+}
+/* ================================= */
+/* NAJVA - WARM CREAM COLOR PALETTE  */
+/* WRITINGS PAGE                     */
+/* ================================= */
+
+body.dummy-writings-page.dummy-light {
+
+    --dummy-bg: #EDE6CF;
+    --dummy-header-bg: #EDE6CF;
+
+    --dummy-surface: #E5DCC2;
+    --dummy-surface-hover: #DCD1B3;
+
+    --dummy-text: #31382A;
+    --dummy-muted: #68654F;
+
+    --dummy-gold: #87682F;
+    --dummy-border: #C9BA96;
+
+    background-color: var(--dummy-bg) !important;
+    color: var(--dummy-text) !important;
+
+}
+
+
+/* پس‌زمینه اصلی */
+
+body.dummy-writings-page.dummy-light,
+body.dummy-writings-page.dummy-light .writings-page {
+
+    background-color: #EDE6CF !important;
+
+}
+
+
+/* سربرگ */
+
+body.dummy-writings-page.dummy-light .dummy-header {
+
+    background-color: #EDE6CF !important;
+    border-bottom: 1px solid #C9BA96;
+
+}
+
+
+/* کارت‌های دل‌نوشته */
+
+body.dummy-writings-page.dummy-light .writings-grid > * {
+
+    background-color: #E5DCC2 !important;
+    color: #31382A !important;
+
+    border-color: #C9BA96 !important;
+
+}
+
+
+/* متن کارت‌ها */
+
+body.dummy-writings-page.dummy-light .writings-grid p {
+
+    color: #31382A !important;
+
+}
+
+
+/* جستجو */
+
+body.dummy-writings-page.dummy-light .search-wrapper {
+
+    background-color: #E5DCC2 !important;
+    border-color: #C9BA96 !important;
+    color: #87682F !important;
+
+}
+
+body.dummy-writings-page.dummy-light #searchInput {
+
+    background-color: transparent !important;
+    color: #31382A !important;
+
+}
+
+body.dummy-writings-page.dummy-light #searchInput::placeholder {
+
+    color: #68654F !important;
+
+}
+
+
+/* دکمه نوشته اتفاقی */
+
+body.dummy-writings-page.dummy-light .random-button {
+
+    background-color: #E5DCC2 !important;
+    color: #87682F !important;
+    border-color: #C9BA96 !important;
+
+}
+
+body.dummy-writings-page.dummy-light .random-button:hover {
+
+    background-color: #DCD1B3 !important;
+
+}
+
+
+/* پنجره نمایش دل‌نوشته */
+
+body.dummy-writings-page.dummy-light .writing-dialog {
+
+    background-color: #E5DCC2 !important;
+    color: #31382A !important;
+    border-color: #C9BA96 !important;
+
+}
+
+body.dummy-writings-page.dummy-light .writing-dialog p {
+
+    color: #31382A !important;
+
+}
+
+
+/* بخش نوشته‌های خالی */
+
+body.dummy-writings-page.dummy-light .empty-state {
+
+    color: #31382A !important;
+
+}
+
+body.dummy-writings-page.dummy-light .empty-state p {
+
+    color: #68654F !important;
+
+}
+
+
+/* بخش پایانی */
+
+body.dummy-writings-page.dummy-light .writings-ending {
+
+    color: #68654F !important;
+
+}
+
+
+/* پاورقی */
+
+body.dummy-writings-page.dummy-light .site-footer {
+
+    background-color: #EDE6CF !important;
+    color: #68654F !important;
+    border-color: #C9BA96 !important;
+
+}
+
+body.dummy-writings-page.dummy-light .site-footer a,
+body.dummy-writings-page.dummy-light .footer-logo {
+
+    color: #87682F !important;
+
+}

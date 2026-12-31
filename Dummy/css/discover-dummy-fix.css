@@ -1,0 +1,567 @@
+/* ================================= */
+/* DUMMY TEAHOUSE                    */
+/* DISCOVER PAGE FIX                  */
+/* اصلاح اختصاصی صفحه کشف کن          */
+/* ================================= */
+
+
+/* --------------------------------- */
+/* 01 - رنگ‌های اصلی حالت شب          */
+/* --------------------------------- */
+
+body.dummy-discover-page {
+
+    --dd-bg: #20382a;
+
+    --dd-surface: #192d22;
+
+    --dd-text: #eee9d5;
+
+    --dd-muted: #a5aa90;
+
+    --dd-gold: #c4a56a;
+
+    --dd-border: #3a4d38;
+
+    margin: 0;
+
+    background: var(--dd-bg);
+
+    color: var(--dd-text);
+
+}
+
+
+/* --------------------------------- */
+/* 02 - تنظیم اندازه بخش‌های اصلی      */
+/* --------------------------------- */
+
+body.dummy-discover-page,
+body.dummy-discover-page .site-header,
+body.dummy-discover-page .discover-page,
+body.dummy-discover-page .discover-footer {
+
+    box-sizing: border-box;
+
+}
+
+
+/* --------------------------------- */
+/* 03 - اصلاح سربرگ سایت              */
+/* --------------------------------- */
+
+body.dummy-discover-page .site-header {
+
+    position: relative;
+
+    display: grid !important;
+
+    grid-template-columns:
+        auto minmax(0, 1fr) auto;
+
+    align-items: center;
+
+    gap: 24px;
+
+    width: 100%;
+
+    min-height: 86px;
+
+    padding: 12px 5%;
+
+    margin: 0;
+
+    background: var(--dd-surface);
+
+    border-bottom:
+        1px solid var(--dd-border);
+
+}
+
+
+/* --------------------------------- */
+/* 04 - اصلاح لوگوی Dummy              */
+/* --------------------------------- */
+
+body.dummy-discover-page .site-header .logo {
+
+    display: flex !important;
+
+    flex-direction: row;
+
+    align-items: center;
+
+    gap: 9px;
+
+    direction: ltr;
+
+    text-decoration: none;
+
+    width: auto;
+
+    padding: 0;
+
+    margin: 0;
+
+    transform: none;
+
+}
+
+
+/* برگ لوگو */
+
+.dummy-discover-leaf {
+
+    font-size: 27px;
+
+    line-height: 1;
+
+}
+
+
+/* مجموعه نام لوگو */
+
+.dummy-discover-brand {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    line-height: 1.25;
+
+}
+
+
+/* نام Dummy */
+
+.dummy-discover-name {
+
+    color: var(--dd-gold);
+
+    font-size: 28px;
+
+    white-space: nowrap;
+
+}
+
+
+/* نوشته TEAHOUSE */
+
+.dummy-discover-subtitle {
+
+    color: var(--dd-muted);
+
+    font-size: 9px;
+
+    letter-spacing: 2px;
+
+}
+
+
+/* --------------------------------- */
+/* 05 - اصلاح منوی سایت               */
+/* --------------------------------- */
+
+body.dummy-discover-page
+.site-header
+.main-nav {
+
+    position: static !important;
+
+    display: flex !important;
+
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 24px;
+
+    width: auto;
+
+    padding: 0;
+
+    margin: 0;
+
+    background: transparent;
+
+    border: 0;
+
+    box-shadow: none;
+
+    transform: none;
+
+}
+
+
+/* لینک‌های منو */
+
+body.dummy-discover-page
+.site-header
+.main-nav a {
+
+    display: inline-block;
+
+    padding: 8px 2px;
+
+    color: var(--dd-muted);
+
+    text-decoration: none;
+
+    white-space: nowrap;
+
+}
+
+
+/* صفحه فعال و حالت هاور */
+
+body.dummy-discover-page
+.site-header
+.main-nav a.active,
+
+body.dummy-discover-page
+.site-header
+.main-nav a:hover {
+
+    color: var(--dd-gold);
+
+}
+
+
+/* --------------------------------- */
+/* 06 - دکمه تغییر حالت شب و روز       */
+/* --------------------------------- */
+
+body.dummy-discover-page
+.site-header
+#themeToggle {
+
+    position: static;
+
+    display: grid;
+
+    place-items: center;
+
+    width: 44px;
+
+    height: 44px;
+
+    min-width: 44px;
+
+    padding: 0;
+
+    margin: 0;
+
+    border:
+        1px solid var(--dd-border);
+
+    border-radius: 50%;
+
+    background: var(--dd-surface);
+
+    color: var(--dd-gold);
+
+    font-size: 23px;
+
+    line-height: 1;
+
+    cursor: pointer;
+
+    transform: none;
+
+}
+
+
+/* --------------------------------- */
+/* 07 - تنظیم محتوای اصلی کشف کن       */
+/* --------------------------------- */
+
+body.dummy-discover-page
+.discover-page {
+
+    width: 100%;
+
+    max-width: 1120px;
+
+    margin-inline: auto;
+
+    padding-inline: 24px;
+
+    background: transparent;
+
+}
+
+
+/* --------------------------------- */
+/* 08 - عنوان‌های اصلی                */
+/* --------------------------------- */
+
+body.dummy-discover-page
+.discover-hero h1,
+
+body.dummy-discover-page
+.section-heading h2 {
+
+    color: var(--dd-text);
+
+}
+
+
+/* توضیحات */
+
+body.dummy-discover-page
+.discover-hero p,
+
+body.dummy-discover-page
+.section-description {
+
+    color: var(--dd-muted);
+
+}
+
+
+/* --------------------------------- */
+/* 09 - تزئینات طلایی                 */
+/* --------------------------------- */
+
+body.dummy-discover-page
+.discover-kicker,
+
+body.dummy-discover-page
+.discover-ornament,
+
+body.dummy-discover-page
+.section-symbol {
+
+    color: var(--dd-gold);
+
+}
+
+
+/* --------------------------------- */
+/* 10 - رنگ کارت‌ها و کادر جستجو       */
+/* --------------------------------- */
+
+body.dummy-discover-page
+.featured-writing,
+
+body.dummy-discover-page
+.discovery-grid > *,
+
+body.dummy-discover-page
+.discover-search-box,
+
+body.dummy-discover-page
+.discover-dialog {
+
+    background: var(--dd-surface);
+
+    border-color: var(--dd-border);
+
+    color: var(--dd-text);
+
+}
+
+
+/* متن داخل کارت‌ها */
+
+body.dummy-discover-page
+.featured-text,
+
+body.dummy-discover-page
+.discovery-grid p,
+
+body.dummy-discover-page
+#discoverDialogText {
+
+    color: var(--dd-text);
+
+}
+
+
+/* --------------------------------- */
+/* 11 - اصلاح پاورقی                  */
+/* --------------------------------- */
+
+body.dummy-discover-page
+.discover-footer {
+
+    background: var(--dd-surface);
+
+    border-color: var(--dd-border);
+
+    color: var(--dd-muted);
+
+}
+
+
+/* لوگوی پاورقی */
+
+body.dummy-discover-page
+.discover-footer-logo {
+
+    color: var(--dd-gold);
+
+}
+
+
+/* ================================= */
+/* 12 - حالت روز                      */
+/* ================================= */
+
+
+/* پشتیبانی از نام‌های رایج کلاس تم */
+
+body.dummy-discover-page.light,
+
+body.dummy-discover-page.light-mode,
+
+body.dummy-discover-page.dummy-light,
+
+body.dummy-discover-page[data-theme="light"] {
+
+    --dd-bg: #e9e1ce;
+
+    --dd-surface: #eee5cf;
+
+    --dd-text: #28382b;
+
+    --dd-muted: #5d654e;
+
+    --dd-gold: #87682f;
+
+    --dd-border: #c9ba96;
+
+    background: var(--dd-bg);
+
+    color: var(--dd-text);
+
+}
+
+
+/* جلوگیری از تغییر جداگانه رنگ محتوای اصلی */
+
+body.dummy-discover-page.light
+.discover-page,
+
+body.dummy-discover-page.light-mode
+.discover-page,
+
+body.dummy-discover-page.dummy-light
+.discover-page,
+
+body.dummy-discover-page[data-theme="light"]
+.discover-page {
+
+    background: transparent;
+
+}
+
+
+/* ================================= */
+/* 13 - نسخه موبایل                   */
+/* ================================= */
+
+@media (max-width: 700px) {
+
+
+    /* سربرگ دو ردیفه */
+
+    body.dummy-discover-page
+    .site-header {
+
+        grid-template-columns: 1fr auto;
+
+        gap: 12px;
+
+        padding: 12px 18px;
+
+    }
+
+
+    /* لوگو */
+
+    body.dummy-discover-page
+    .site-header
+    .logo {
+
+        grid-column: 1;
+
+        grid-row: 1;
+
+        justify-self: start;
+
+    }
+
+
+    /* دکمه شب و روز */
+
+    body.dummy-discover-page
+    .site-header
+    #themeToggle {
+
+        grid-column: 2;
+
+        grid-row: 1;
+
+        justify-self: end;
+
+    }
+
+
+    /* منو در ردیف دوم */
+
+    body.dummy-discover-page
+    .site-header
+    .main-nav {
+
+        grid-column: 1 / -1;
+
+        grid-row: 2;
+
+        gap: 8px 14px;
+
+    }
+
+
+    /* فاصله محتوای اصلی از کناره‌ها */
+
+    body.dummy-discover-page
+    .discover-page {
+
+        padding-inline: 16px;
+
+    }
+
+}
+/* اصلاح موقت حالت روز کشف کن */
+
+html.light body.dummy-discover-page,
+html.light-mode body.dummy-discover-page,
+html[data-theme="light"] body.dummy-discover-page,
+html[data-theme="light-mode"] body.dummy-discover-page,
+html[data-theme="day"] body.dummy-discover-page,
+body.dummy-discover-page.light,
+body.dummy-discover-page.light-mode,
+body.dummy-discover-page[data-theme="light"] {
+
+    --dd-bg: #e9e1ce;
+
+    --dd-surface: #eee5cf;
+
+    --dd-text: #28382b;
+
+    --dd-muted: #5d654e;
+
+    --dd-gold: #87682f;
+
+    --dd-border: #c9ba96;
+
+    background-color: var(--dd-bg);
+
+    color: var(--dd-text);
+
+}

@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#101d17">
+
+    <meta name="description"
+          content="دل‌نوشته‌های Dummy Teahouse؛ جایی برای کلمه‌هایی که در دل مانده‌اند.">
+
+    <title>دل‌نوشته‌ها | Dummy Teahouse</title>
+
+    <!-- استایل‌های قبلی سایت -->
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet" href="css/explore.css">
+
+    <!-- استایل اختصاصی دل‌نوشته‌ها -->
+
+    <link rel="stylesheet" href="css/writings-fix.css">
+
+</head>
+
+<body class="dummy-writings-page">
+
+    <!-- سربرگ جدید -->
+
+    <header class="dummy-header">
+
+        <!-- لوگوی اصلی -->
+
+        <a href="index.html" class="dummy-logo">
+
+            <span class="dummy-leaf">
+                🌱
+            </span>
+
+            <span class="dummy-brand">
+
+                <span class="dummy-name">
+                    𝒟𝓊𝓂𝓂𝓎
+                </span>
+
+                <span class="dummy-subtitle">
+                    TEAHOUSE
+                </span>
+
+            </span>
+
+        </a>
+
+
+        <!-- منوی اصلی -->
+
+        <nav class="dummy-nav" aria-label="منوی اصلی">
+
+            <a href="index.html">
+                خانه
+            </a>
+
+            <a href="delneveshteh.html"
+               class="dummy-active"
+               aria-current="page">
+                دل‌نوشته‌ها
+            </a>
+
+            <a href="explore.html">
+                کشف کن
+            </a>
+
+            <a href="music.html">
+                موسیقی
+            </a>
+
+            <a href="contact.html">
+                ارتباط با ما
+            </a>
+
+        </nav>
+
+
+        <!-- تغییر حالت شب و روز -->
+
+        <button
+            type="button"
+            id="dummyThemeToggle"
+            class="dummy-theme-btn"
+            title="تغییر حالت شب و روز"
+            aria-label="تغییر حالت شب و روز">
+
+            ☀
+
+        </button>
+
+    </header>
+
+
+    <!-- محتوای اصلی -->
+
+    <main class="writings-page">
+
+        <!-- معرفی صفحه -->
+
+        <section class="writings-hero">
+
+            <span class="hero-small-title">
+                گوشه‌ای برای کلمات
+            </span>
+
+            <div class="hero-ornament">
+                ───── ❦ ─────
+            </div>
+
+            <h1>
+                دل‌نوشته‌ها
+            </h1>
+
+            <p>
+                دوست من،
+                اینجا قرار نیست همه‌چیز خوب باشد؛
+                همین که واقعی باشد، کافی‌ست.
+            </p>
+
+        </section>
+
+
+        <!-- ابزارهای جستجو -->
+
+        <section class="writings-tools">
+
+            <div class="search-wrapper">
+
+                <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.7">
+
+                    <circle cx="11" cy="11" r="7"/>
+
+                    <path d="M16 16L21 21"/>
+
+                </svg>
+
+                <input
+                    type="search"
+                    id="searchInput"
+                    placeholder="دنبال کدام کلمه می‌گردی؟"
+                    aria-label="جستجوی دل‌نوشته‌ها">
+
+            </div>
+
+            <button
+                type="button"
+                id="randomButton"
+                class="random-button">
+
+                <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.7">
+
+                    <path d="M3 6h3c5 0 7 12 12 12h3"/>
+
+                    <path d="M17 14l4 4-4 4"/>
+
+                    <path d="M3 18h3c5 0 7-12 12-12h3"/>
+
+                    <path d="M17 2l4 4-4 4"/>
+
+                </svg>
+
+                یک نوشته اتفاقی
+
+            </button>
+
+        </section>
+
+
+        <!-- تعداد نوشته‌ها -->
+
+        <div class="writings-info">
+
+            <span id="writingsCount">
+                ۰ نوشته
+            </span>
+
+            <span class="info-decoration">
+                ✦
+            </span>
+
+        </div>
+
+
+        <!-- محل نمایش نوشته‌ها -->
+
+        <section
+            id="writingsContainer"
+            class="writings-grid">
+
+        </section>
+
+
+        <!-- حالت نبود نتیجه -->
+
+        <section
+            id="emptyState"
+            class="empty-state"
+            hidden>
+
+            <div class="empty-icon">
+                ♧
+            </div>
+
+            <h2>
+                چیزی پیدا نشد...
+            </h2>
+
+            <p>
+                شاید این کلمه هنوز مهمان
+                Dummy Teahouse نشده باشد.
+            </p>
+
+            <button
+                type="button"
+                id="clearSearchButton">
+
+                نمایش همه نوشته‌ها
+
+            </button>
+
+        </section>
+
+
+        <!-- پیام انتهایی -->
+
+        <section class="writings-ending">
+
+            <div class="ending-ornament">
+                ──── ❧ ────
+            </div>
+
+            <p>
+                بعضی حرف‌ها را نمی‌شود گفت؛
+                می‌شود نوشت.
+            </p>
+
+            <span>
+                مدیریت بحران فقط چای
+            </span>
+
+        </section>
+
+    </main>
+
+
+    <!-- پنجره نمایش یک نوشته -->
+
+    <dialog
+        id="writingDialog"
+        class="writing-dialog"
+        aria-label="نمایش دل‌نوشته">
+
+        <button
+            type="button"
+            id="closeDialogButton"
+            class="dialog-close"
+            aria-label="بستن">
+
+            ×
+
+        </button>
+
+        <div class="dialog-decoration">
+            ❦
+        </div>
+
+        <p id="dialogText"></p>
+
+        <span id="dialogAuthor"></span>
+
+    </dialog>
+
+
+    <!-- پیام کوچک پایین صفحه -->
+
+    <div
+        id="toast"
+        class="toast"
+        role="status"
+        aria-live="polite">
+
+    </div>
+
+
+    <!-- پاورقی -->
+
+    <footer class="site-footer">
+
+        <div class="footer-brand">
+
+            <span class="footer-logo">
+                🌱 𝒟𝓊𝓂𝓂𝓎
+            </span>
+
+            <p>
+                مدیریت بحران فقط چای
+            </p>
+
+        </div>
+
+        <div class="footer-links">
+
+            <a href="index.html">
+                خانه
+            </a>
+
+            <a href="delneveshteh.html">
+                دل‌نوشته‌ها
+            </a>
+
+            <a href="music.html">
+                موسیقی
+            </a>
+
+            <a href="contact.html">
+                ارتباط با ما
+            </a>
+
+        </div>
+
+        <a
+            class="telegram-link"
+            href="https://t.me/o0Adamak0o"
+            target="_blank"
+            rel="noopener noreferrer">
+
+            کانال تلگرام Dummy Teahouse
+
+        </a>
+
+        <p class="copyright">
+
+            © <span id="currentYear"></span>
+            Dummy Teahouse
+
+        </p>
+
+    </footer>
+
+
+    <!-- فایل‌های جاوااسکریپت قبلی -->
+
+    <script src="js/app.js"></script>
+
+    <script src="js/writings.js"></script>
+
+    <script src="js/explore.js"></script>
+
+
+    <!-- تنظیمات اختصاصی این صفحه -->
+
+    <script src="js/writings-fix.js"></script>
+
+</body>
+
+</html>

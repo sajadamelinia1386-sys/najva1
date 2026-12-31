@@ -1,0 +1,1092 @@
+/* =========================
+   تنظیمات اصلی سایت
+========================= */
+
+:root {
+    --background: #20382b;
+    --background-soft: #294536;
+    --header: #1a3024;
+
+    --text: #eee5d1;
+    --text-soft: #bdb69d;
+
+    --accent: #c4a36a;
+    --accent-dark: #a5834e;
+
+    --border: #52604a;
+    --card: #294536;
+}
+
+/* حالت روشن */
+
+body.light {
+    --background: #eee5d1;
+    --background-soft: #e4d6b7;
+    --header: #f4ecd9;
+
+    --text: #344335;
+    --text-soft: #71684e;
+
+    --accent: #806037;
+    --accent-dark: #694b28;
+
+    --border: #c4b38c;
+    --card: #e4d6b7;
+}
+
+/* تنظیمات عمومی */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--background);
+    color: var(--text);
+    font-family: Tahoma, Arial, sans-serif;
+    transition:
+        background-color 0.5s,
+        color 0.5s;
+    line-height: 1.9;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+/* =========================
+   نوار بالای سایت
+========================= */
+
+.header {
+    width: 100%;
+    min-height: 85px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 15px 7%;
+
+    background: var(--header);
+    border-bottom: 1px solid var(--border);
+
+    transition: 0.5s;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    font-size: 28px;
+    color: var(--accent);
+    direction: ltr;
+}
+
+.logo-icon {
+    font-size: 23px;
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.navigation a {
+    color: var(--text-soft);
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.navigation a:hover,
+.navigation a.active {
+    color: var(--accent);
+}
+
+.theme-button {
+    width: 44px;
+    height: 44px;
+
+    border: 1px solid var(--border);
+    border-radius: 50%;
+
+    background: transparent;
+    color: var(--accent);
+
+    font-size: 22px;
+
+    transition: 0.3s;
+}
+
+.theme-button:hover {
+    background: var(--accent);
+    color: var(--header);
+    transform: rotate(15deg);
+}
+
+/* =========================
+   صفحه اصلی
+========================= */
+
+.hero {
+    width: 100%;
+    min-height: 650px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 70px 10%;
+
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            circle at 25% 45%,
+            var(--background-soft),
+            var(--background)
+        );
+}
+
+.hero-content {
+    flex: 1;
+    animation: fadeIn 1.3s ease;
+}
+
+.welcome {
+    color: var(--accent);
+    font-size: 14px;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 5vw, 75px);
+    line-height: 1.5;
+    margin-bottom: 25px;
+    font-weight: bold;
+}
+
+.hero h1 span {
+    display: block;
+    color: var(--accent);
+}
+
+.description {
+    max-width: 430px;
+
+    font-size: 18px;
+    line-height: 2.3;
+
+    color: var(--text-soft);
+
+    margin-bottom: 35px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.primary-button,
+.secondary-button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+
+    min-width: 145px;
+
+    padding: 11px 22px;
+
+    border-radius: 8px;
+    font-size: 14px;
+
+    transition: 0.3s;
+}
+
+.primary-button {
+    background: var(--accent);
+    color: #20382b;
+    border: 1px solid var(--accent);
+}
+
+.primary-button:hover {
+    background: var(--accent-dark);
+    border-color: var(--accent-dark);
+    transform: translateY(-4px);
+}
+
+.secondary-button {
+    background: transparent;
+    color: var(--accent);
+    border: 1px solid var(--accent);
+}
+
+.secondary-button:hover {
+    background: var(--accent);
+    color: var(--header);
+    transform: translateY(-4px);
+}
+
+/* =========================
+   صحنه چای
+========================= */
+
+.tea-scene {
+    position: relative;
+
+    flex: 1;
+
+    min-height: 400px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    animation: fadeIn 2s ease;
+}
+
+/* استکان */
+
+.tea-cup {
+    position: absolute;
+
+    width: 145px;
+    height: 180px;
+
+    top: 110px;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(255,255,255,0.25),
+            rgba(140,57,25,0.25),
+            rgba(255,255,255,0.12)
+        ),
+        linear-gradient(
+            to top,
+            #682b15,
+            #a34e24,
+            #c47a3c
+        );
+
+    border: 4px solid rgba(236,217,177,0.7);
+
+    border-radius:
+        25px 25px 48px 48px;
+
+    box-shadow:
+        inset 8px 0 15px rgba(255,255,255,0.15),
+        0 15px 35px rgba(0,0,0,0.3);
+
+    z-index: 2;
+}
+
+/* سطح چای */
+
+.tea-surface {
+    position: absolute;
+
+    width: 137px;
+    height: 28px;
+
+    top: -7px;
+    right: 0;
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            ellipse,
+            #c77a3d,
+            #84391c
+        );
+
+    border: 2px solid rgba(238,205,148,0.7);
+}
+
+/* نعلبکی */
+
+.saucer {
+    position: absolute;
+
+    width: 245px;
+    height: 55px;
+
+    top: 268px;
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            ellipse,
+            #f1e7cd 35%,
+            #b6a17b 70%,
+            #f1e7cd 100%
+        );
+
+    box-shadow:
+        0 20px 35px rgba(0,0,0,0.3);
+
+    z-index: 1;
+}
+
+/* بخار چای */
+
+.tea-steam {
+    position: absolute;
+
+    width: 130px;
+    height: 140px;
+
+    top: -15px;
+
+    z-index: 3;
+}
+
+.tea-steam span {
+    position: absolute;
+
+    bottom: 0;
+
+    width: 18px;
+    height: 90px;
+
+    border-left: 2px solid rgba(238,229,209,0.5);
+
+    border-radius: 50%;
+
+    opacity: 0;
+
+    animation: steam 3.5s infinite ease-out;
+}
+
+.tea-steam span:nth-child(1) {
+    left: 30px;
+    animation-delay: 0s;
+}
+
+.tea-steam span:nth-child(2) {
+    left: 65px;
+    animation-delay: 1.1s;
+}
+
+.tea-steam span:nth-child(3) {
+    left: 95px;
+    animation-delay: 2.2s;
+}
+
+.tea-caption {
+    position: absolute;
+
+    top: 345px;
+
+    color: var(--accent);
+    font-size: 15px;
+}
+
+/* =========================
+   بخش معرفی
+========================= */
+
+.about {
+    text-align: center;
+
+    padding: 90px 20px;
+
+    background: var(--background-soft);
+
+    transition: 0.5s;
+}
+
+.small-title {
+    color: var(--accent);
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.about h2 {
+    max-width: 700px;
+
+    margin: auto auto 25px;
+
+    font-size: clamp(24px, 4vw, 38px);
+
+    line-height: 1.8;
+}
+
+.about > p:last-child {
+    max-width: 650px;
+
+    margin: auto;
+
+    color: var(--text-soft);
+
+    font-size: 16px;
+    line-height: 2.4;
+}
+
+/* =========================
+   پایین صفحه
+========================= */
+
+.footer {
+    padding: 35px 20px;
+
+    text-align: center;
+
+    background: var(--header);
+
+    border-top: 1px solid var(--border);
+
+    color: var(--text-soft);
+
+    font-size: 13px;
+
+    transition: 0.5s;
+}
+
+.footer p:first-child {
+    color: var(--accent);
+    font-size: 22px;
+    margin-bottom: 5px;
+}
+
+/* =========================
+   انیمیشن‌ها
+========================= */
+
+@keyframes fadeIn {
+
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes steam {
+
+    0% {
+        opacity: 0;
+        transform:
+            translateY(0)
+            translateX(0);
+    }
+
+    30% {
+        opacity: 0.7;
+    }
+
+    70% {
+        opacity: 0.35;
+    }
+
+    100% {
+        opacity: 0;
+        transform:
+            translateY(-100px)
+            translateX(20px);
+    }
+}
+
+/* =========================
+   نسخه موبایل
+========================= */
+
+@media (max-width: 768px) {
+
+    .header {
+        flex-wrap: wrap;
+        gap: 15px;
+        padding: 15px 5%;
+    }
+
+    .logo {
+        font-size: 24px;
+    }
+
+    .navigation {
+        order: 3;
+
+        width: 100%;
+
+        justify-content: space-between;
+
+        gap: 10px;
+    }
+
+    .navigation a {
+        font-size: 12px;
+    }
+
+    .hero {
+        flex-direction: column;
+
+        padding: 60px 7% 25px;
+
+        text-align: center;
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+
+    .description {
+        margin-right: auto;
+        margin-left: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .tea-scene {
+        width: 100%;
+        min-height: 420px;
+    }
+
+    .about {
+        padding: 65px 20px;
+    }
+}
+
+/* کاهش حرکت برای کاربران */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+/* ================================
+   Dummy - چایخانه قدیمی
+   مرحله چهارم
+================================ */
+
+/* بافت قدیمی پس‌زمینه */
+
+body {
+    background-image:
+        radial-gradient(
+            rgba(238, 225, 190, 0.04) 1px,
+            transparent 1px
+        );
+
+    background-size: 5px 5px;
+}
+
+
+/* صحنه جدید چای */
+
+.tea-scene {
+    position: relative;
+    isolation: isolate;
+    min-height: 470px;
+}
+
+
+/* هاله نور پشت قوری */
+
+.tea-halo {
+    position: absolute;
+
+    width: 390px;
+    height: 390px;
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(195, 163, 100, 0.16),
+            transparent 70%
+        );
+
+    filter: blur(15px);
+
+    pointer-events: none;
+
+    animation: haloBreath 5s infinite ease-in-out;
+}
+
+
+/* تصویرسازی SVG */
+
+.tea-art {
+    position: absolute;
+
+    width: min(100%, 440px);
+    height: auto;
+
+    top: 15px;
+
+    overflow: visible;
+
+    z-index: 2;
+
+    filter:
+        drop-shadow(
+            0 18px 20px rgba(0, 0, 0, 0.18)
+        );
+}
+
+
+/* حرکت آرام قوری */
+
+.kettle {
+    transform-box: fill-box;
+    transform-origin: 80% 85%;
+
+    animation:
+        pourKettle 7s infinite ease-in-out;
+}
+
+
+/* حرکت قوری */
+
+@keyframes pourKettle {
+
+    0% {
+        transform: rotate(-8deg) translateY(0);
+    }
+
+    15% {
+        transform: rotate(0deg) translateY(-3px);
+    }
+
+    30% {
+        transform: rotate(5deg) translateY(0);
+    }
+
+    70% {
+        transform: rotate(5deg) translateY(0);
+    }
+
+    85% {
+        transform: rotate(-5deg) translateY(-2px);
+    }
+
+    100% {
+        transform: rotate(-8deg) translateY(0);
+    }
+}
+
+
+/* جریان چای */
+
+.tea-stream {
+    opacity: 0;
+
+    stroke-dasharray: 8 5;
+
+    animation:
+        teaPour 7s infinite ease-in-out,
+        teaFlow 0.45s infinite linear;
+}
+
+
+/* ظاهر و ناپدید شدن چای */
+
+@keyframes teaPour {
+
+    0% {
+        opacity: 0;
+    }
+
+    24% {
+        opacity: 0;
+    }
+
+    30% {
+        opacity: 1;
+    }
+
+    70% {
+        opacity: 1;
+    }
+
+    78% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 0;
+    }
+}
+
+
+/* حرکت مایع */
+
+@keyframes teaFlow {
+
+    from {
+        stroke-dashoffset: 26;
+    }
+
+    to {
+        stroke-dashoffset: 0;
+    }
+}
+
+
+/* پر شدن استکان */
+
+.tea-fill {
+    transform-box: fill-box;
+    transform-origin: center bottom;
+
+    animation:
+        fillCup 7s infinite ease-in-out;
+}
+
+
+@keyframes fillCup {
+
+    0% {
+        transform: scaleY(0.25);
+    }
+
+    25% {
+        transform: scaleY(0.25);
+    }
+
+    70% {
+        transform: scaleY(0.9);
+    }
+
+    100% {
+        transform: scaleY(0.25);
+    }
+}
+
+
+/* بخار جدید */
+
+.steam-line {
+    fill: none;
+
+    stroke: #eee5d1;
+
+    stroke-width: 2.5;
+
+    stroke-linecap: round;
+
+    opacity: 0;
+
+    animation:
+        newSteam 4s infinite ease-out;
+}
+
+
+.steam-one {
+    animation-delay: 0s;
+}
+
+.steam-two {
+    animation-delay: 1.2s;
+}
+
+.steam-three {
+    animation-delay: 2.4s;
+}
+
+
+@keyframes newSteam {
+
+    0% {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    30% {
+        opacity: 0.55;
+    }
+
+    100% {
+        opacity: 0;
+        transform: translateY(-35px);
+    }
+}
+
+
+/* تنفس نور */
+
+@keyframes haloBreath {
+
+    0%,
+    100% {
+        opacity: 0.7;
+        transform: scale(0.95);
+    }
+
+    50% {
+        opacity: 1;
+        transform: scale(1.05);
+    }
+}
+
+
+/* نوشته زیر چای */
+
+.tea-caption {
+    top: auto;
+
+    bottom: 8px;
+
+    font-size: 15px;
+
+    letter-spacing: 1px;
+
+    color: var(--accent);
+}
+
+
+/* افکت گرم صفحه اصلی */
+
+.hero {
+    position: relative;
+    isolation: isolate;
+}
+
+
+.hero::before {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    z-index: -1;
+
+    pointer-events: none;
+
+    opacity: 0.15;
+
+    background:
+        repeating-linear-gradient(
+            45deg,
+            transparent,
+            transparent 3px,
+            rgba(255, 255, 255, 0.04) 4px,
+            transparent 5px
+        );
+}
+
+
+/* عنوان صفحه اصلی */
+
+.hero h1 {
+    text-shadow:
+        0 5px 25px rgba(0, 0, 0, 0.15);
+}
+
+
+/* دکمه های قدیمی */
+
+.primary-button,
+.secondary-button {
+    border-radius: 5px;
+
+    box-shadow:
+        0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+
+/* نسخه موبایل */
+
+@media (max-width: 768px) {
+
+    .tea-scene {
+        min-height: 390px;
+    }
+
+    .tea-art {
+        width: min(100%, 370px);
+        top: 0;
+    }
+
+    .tea-halo {
+        width: 310px;
+        height: 310px;
+    }
+
+    .tea-caption {
+        bottom: 5px;
+    }
+}
+
+
+/* احترام به تنظیمات کاهش حرکت */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .kettle,
+    .tea-stream,
+    .tea-fill,
+    .steam-line,
+    .tea-halo {
+        animation: none !important;
+    }
+
+    .tea-stream {
+        opacity: 0;
+    }
+
+    .steam-line {
+        opacity: 0;
+    }
+}
+/* لوگوی متنی اختصاصی */
+
+.brand-name {
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+
+    line-height: 1.15;
+}
+
+.brand-name > span {
+    font-size: 30px;
+
+    color: var(--accent);
+}
+
+.brand-name small {
+    font-size: 8px;
+
+    letter-spacing: 4px;
+
+    color: var(--text-soft);
+
+    margin-top: 5px;
+
+    font-family: Arial, sans-serif;
+}
+
+.logo {
+    transition: transform 0.35s;
+}
+
+.logo:hover {
+    transform: translateY(-3px);
+}
+/* دکمه اختصاصی تلگرام */
+
+.telegram-button {
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 8px;
+
+    min-width: 145px;
+
+    padding: 11px 20px;
+
+    border-radius: 5px;
+
+    border: 1px solid var(--border);
+
+    color: var(--text-soft);
+
+    font-size: 14px;
+
+    transition: all 0.35s;
+
+    background: transparent;
+}
+
+.telegram-button:hover {
+    color: var(--accent);
+
+    border-color: var(--accent);
+
+    background:
+        rgba(195, 163, 100, 0.08);
+
+    transform: translateY(-4px);
+}
+/* تزئینات قدیمی عنوان */
+
+.about h2::before {
+    content: "✦ ───── ✦";
+
+    display: block;
+
+    color: var(--accent);
+
+    font-size: 14px;
+
+    font-weight: normal;
+
+    margin-bottom: 20px;
+
+    letter-spacing: 5px;
+}
+
+.about h2::after {
+    content: "───── ❦ ─────";
+
+    display: block;
+
+    color: var(--accent);
+
+    font-size: 15px;
+
+    font-weight: normal;
+
+    margin-top: 25px;
+}
+
+
+/* افکت لینک‌های منو */
+
+.navigation a {
+    position: relative;
+}
+
+.navigation a::after {
+    content: "";
+
+    position: absolute;
+
+    bottom: -7px;
+    right: 0;
+
+    width: 0;
+    height: 1px;
+
+    background: var(--accent);
+
+    transition: width 0.35s;
+}
+
+.navigation a:hover::after {
+    width: 100%;
+}

@@ -1,0 +1,2102 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>مدیریت نجوا</title>
+
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+
+<body>
+
+    <aside class="sidebar">
+
+        <div class="admin-logo">
+            <span class="logo-icon">🌱</span>
+            <h1>نجوا</h1>
+            <p>پنل مدیریت</p>
+        </div>
+
+        <nav class="admin-menu">
+
+            <button class="menu-item active"
+                    data-page="dashboard">
+                <span>⌂</span>
+                داشبورد
+            </button>
+
+            <button class="menu-item"
+                    data-page="writings">
+                <span>✎</span>
+                مدیریت دلنوشته‌ها
+            </button>
+
+            <button class="menu-item"
+                    data-page="music">
+                <span>♫</span>
+                مدیریت رادیو نجوا
+            </button>
+
+            <button class="menu-item"
+                    data-page="discover">
+                <span>✧</span>
+                مدیریت کشف کن
+            </button>
+
+            <button class="menu-item"
+                    data-page="messages">
+                <span>✉</span>
+                پیام‌های کاربران
+            </button>
+
+            <button class="menu-item"
+                    data-page="settings">
+                <span>⚙</span>
+                تنظیمات
+            </button>
+
+        </nav>
+
+        <a href="index.html" class="back-site">
+            بازگشت به سایت
+        </a>
+
+    </aside>
+
+
+    <main class="admin-main">
+
+        <header class="admin-header">
+
+            <div>
+                <h2 id="pageTitle">داشبورد</h2>
+                <p id="pageDescription">
+                    خوش آمدید به پنل مدیریت نجوا
+                </p>
+            </div>
+
+            <div class="admin-profile">
+                <span>مدیر سایت</span>
+                <div class="profile-icon">ن</div>
+            </div>
+
+        </header>
+
+
+        <!-- داشبورد -->
+
+        <section class="admin-page active"
+                 id="dashboard">
+
+            <div class="welcome-card">
+
+                <span class="welcome-icon">🌿</span>
+
+                <div>
+                    <h2>به مدیریت نجوا خوش آمدی</h2>
+
+                    <p>
+                        اینجا نقطه شروع مدیریت تمام بخش‌های
+                        دنیای کوچکی است که ساخته‌ایم.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="stats-grid">
+
+                <article class="stat-card">
+
+                    <div class="stat-icon">✎</div>
+
+                    <div>
+                        <p>دلنوشته‌ها</p>
+                        <h3 id="writingCount">—</h3>
+                    </div>
+
+                </article>
+
+
+                <article class="stat-card">
+
+                    <div class="stat-icon">♫</div>
+
+                    <div>
+                        <p>موزیک‌ها</p>
+                        <h3 id="musicCount">—</h3>
+                    </div>
+
+                </article>
+
+
+                <article class="stat-card">
+
+                    <div class="stat-icon">✧</div>
+
+                    <div>
+                        <p>متن‌های کشف کن</p>
+                        <h3 id="discoverCount">—</h3>
+                    </div>
+
+                </article>
+
+
+                <article class="stat-card">
+
+                    <div class="stat-icon">✉</div>
+
+                    <div>
+                        <p>پیام‌های کاربران</p>
+                        <h3 id="messageCount">—</h3>
+                    </div>
+
+                </article>
+
+            </div>
+
+
+            <div class="dashboard-grid">
+
+                <article class="panel-card">
+
+                    <h3>دسترسی سریع</h3>
+
+                    <div class="quick-actions">
+
+                        <button data-go="writings">
+                            افزودن دلنوشته
+                            <span>←</span>
+                        </button>
+
+                        <button data-go="music">
+                            افزودن موزیک
+                            <span>←</span>
+                        </button>
+
+                        <button data-go="discover">
+                            افزودن متن جدید
+                            <span>←</span>
+                        </button>
+
+                        <button data-go="messages">
+                            مشاهده پیام‌ها
+                            <span>←</span>
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <article class="panel-card">
+
+                    <h3>وضعیت توسعه سایت</h3>
+
+                    <div class="project-status">
+
+                        <div>
+                            <span>صفحه اصلی</span>
+                            <strong class="status-done">
+                                تکمیل شده
+                            </strong>
+                        </div>
+
+                        <div>
+                            <span>دلنوشته‌ها</span>
+                            <strong class="status-done">
+                                تکمیل شده
+                            </strong>
+                        </div>
+
+                        <div>
+                            <span>کشف کن</span>
+                            <strong class="status-done">
+                                تکمیل شده
+                            </strong>
+                        </div>
+
+                        <div>
+                            <span>رادیو نجوا</span>
+                            <strong class="status-done">
+                                تکمیل شده
+                            </strong>
+                        </div>
+
+                        <div>
+                            <span>ارتباط با ما</span>
+                            <strong class="status-done">
+                                تکمیل شده
+                            </strong>
+                        </div>
+
+                        <div>
+                            <span>پنل مدیریت</span>
+                            <strong class="status-progress">
+                                در حال توسعه
+                            </strong>
+                        </div>
+
+                        <div>
+                            <span>انتشار اینترنتی</span>
+                            <strong class="status-wait">
+                                در انتظار
+                            </strong>
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+       <!-- مدیریت دلنوشته‌ها -->
+
+<section class="admin-page" id="writings">
+
+    <div class="section-heading">
+        <div>
+            <h2>مدیریت دلنوشته‌ها</h2>
+            <p>
+                بنویس، پیش‌نمایش بگیر و دلنوشته‌های
+                نجوا را مدیریت کن.
+            </p>
+        </div>
+    </div>
+
+
+    <div class="writing-admin-grid">
+
+        <!-- فرم ثبت دلنوشته -->
+
+        <article class="panel-card writing-form-card">
+
+            <div class="writing-panel-title">
+
+                <div class="writing-panel-icon">✎</div>
+
+                <div>
+                    <h3 id="adminWritingFormTitle">دلنوشته جدید</h3>
+                    <p id="adminWritingFormDescription">
+    یک متن تازه به دنیای نجوا اضافه کن.
+</p>
+                </div>
+
+            </div>
+
+            <form id="adminWritingForm">
+
+                <div class="admin-field">
+
+                    <label for="adminWritingTitle">
+                        عنوان دلنوشته
+                    </label>
+
+                    <input
+                        type="text"
+                        id="adminWritingTitle"
+                        placeholder="مثلاً: پشت پنجره"
+                        maxlength="120"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="admin-field-row">
+
+                    <div class="admin-field">
+
+                        <label for="adminWritingAuthor">
+                            نام نویسنده
+                        </label>
+
+                        <input
+                            type="text"
+                            id="adminWritingAuthor"
+                            placeholder="نام نویسنده"
+                            maxlength="80"
+                        >
+
+                    </div>
+
+                    <div class="admin-field">
+
+                        <label for="adminWritingCategory">
+                            دسته‌بندی
+                        </label>
+
+                        <select id="adminWritingCategory">
+
+                            <option value="آزاد">
+                                آزاد
+                            </option>
+
+                            <option value="احساسی">
+                                احساسی
+                            </option>
+
+                            <option value="فلسفی">
+                                فلسفی
+                            </option>
+
+                            <option value="ادبی">
+                                ادبی
+                            </option>
+
+                            <option value="اجتماعی">
+                                اجتماعی
+                            </option>
+
+                            <option value="شعر">
+                                شعر
+                            </option>
+
+                            <option value="دلنوشته">
+                                دلنوشته
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+
+                <div class="admin-field">
+
+                    <label for="adminWritingContent">
+                        متن دلنوشته
+                    </label>
+
+                    <textarea
+                        id="adminWritingContent"
+                        rows="10"
+                        placeholder="گاهی آدم فقط دلش می‌خواهد چند خط بنویسد..."
+                        required
+                    ></textarea>
+
+                    <div class="writing-counter">
+                        <span id="adminWritingCharCount">۰</span>
+                        کاراکتر
+                    </div>
+
+                </div>
+
+
+               <div class="writing-form-actions">
+
+    <button
+        type="button"
+        id="adminPreviewWriting"
+        class="admin-secondary-btn"
+    >
+        پیش‌نمایش
+    </button>
+
+    <button
+        type="button"
+        id="adminCancelEdit"
+        class="admin-secondary-btn"
+        hidden
+    >
+        انصراف از ویرایش
+    </button>
+
+    <button
+        type="submit"
+        id="adminWritingSubmit"
+        class="admin-primary-btn"
+    >
+        ذخیره دلنوشته
+    </button>
+
+</div>
+
+            </form>
+
+        </article>
+
+
+        <!-- پیش‌نمایش -->
+
+        <article class="panel-card writing-preview-card">
+
+            <div class="writing-panel-title">
+
+                <div class="writing-panel-icon">✧</div>
+
+                <div>
+                    <h3>پیش‌نمایش دلنوشته</h3>
+                    <p>
+                        قبل از ثبت، نوشته‌ات را اینجا ببین.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="admin-writing-preview">
+
+                <span
+                    id="adminPreviewCategory"
+                    class="admin-category-tag"
+                >
+                    آزاد
+                </span>
+
+                <h3 id="adminPreviewTitle">
+                    عنوان دلنوشته
+                </h3>
+
+                <p id="adminPreviewContent">
+                    متن دلنوشته در این قسمت نمایش داده
+                    خواهد شد.
+                </p>
+
+                <div class="admin-preview-footer">
+
+                    <span id="adminPreviewAuthor">
+                        نویسنده نجوا
+                    </span>
+
+                    <span id="adminPreviewDate">
+                        پیش‌نمایش
+                    </span>
+
+                </div>
+
+            </div>
+
+        </article>
+
+    </div>
+
+
+    <!-- فهرست دلنوشته‌ها -->
+
+    <article class="panel-card admin-writing-list-panel">
+
+        <div class="writing-list-header">
+
+            <div>
+
+                <h3>دلنوشته‌های ثبت‌شده</h3>
+
+                <p>
+                    فهرست نوشته‌هایی که از پنل مدیریت
+                    ثبت کرده‌ای.
+                </p>
+
+            </div>
+
+            <div class="admin-writing-total">
+
+                <strong id="adminWritingTotal">۰</strong>
+
+                <span>دلنوشته</span>
+
+            </div>
+
+        </div>
+
+
+        <div class="admin-writing-search">
+
+            <input
+                type="search"
+                id="adminWritingSearch"
+                placeholder="جست‌وجو در دلنوشته‌ها..."
+            >
+
+            <select id="adminWritingFilter">
+
+                <option value="all">
+                    همه دسته‌بندی‌ها
+                </option>
+
+                <option value="آزاد">آزاد</option>
+                <option value="احساسی">احساسی</option>
+                <option value="فلسفی">فلسفی</option>
+                <option value="ادبی">ادبی</option>
+                <option value="اجتماعی">اجتماعی</option>
+                <option value="شعر">شعر</option>
+                <option value="دلنوشته">دلنوشته</option>
+
+            </select>
+
+        </div>
+
+
+        <div
+            id="adminWritingList"
+            class="admin-writing-list"
+        ></div>
+
+
+        <div
+            id="adminWritingEmpty"
+            class="admin-writing-empty"
+        >
+
+            <span>✎</span>
+
+            <h3>هنوز دلنوشته‌ای ثبت نشده</h3>
+
+            <p>
+                اولین نوشته را ثبت کن تا این بخش
+                کم‌کم جان بگیرد.
+            </p>
+
+        </div>
+
+
+        <div
+            id="adminWritingNoResult"
+            class="admin-writing-empty"
+            hidden
+        >
+
+            <span>⌕</span>
+
+            <h3>نتیجه‌ای پیدا نشد</h3>
+
+            <p>
+                عبارت یا دسته‌بندی دیگری را امتحان کن.
+            </p>
+
+        </div>
+
+    </article>
+
+</section>
+
+        <!-- مدیریت رادیو -->
+
+      <!-- مدیریت رادیو نجوا -->
+
+
+<section class="admin-page" id="music">
+
+    <!-- عنوان بخش -->
+    <div class="section-heading">
+        <div>
+            <h2>مدیریت رادیو نجوا</h2>
+            <p>افزودن، ویرایش و مدیریت آهنگ‌های نجوا</p>
+        </div>
+    </div>
+
+    <!-- پیام عملیات -->
+    <div
+        id="adminMusicNotice"
+        class="admin-music-notice"
+        role="status"
+        hidden
+    ></div>
+
+    <!-- فرم مدیریت آهنگ -->
+    <article class="panel-card music-admin-form-card">
+
+        <div class="writing-panel-title">
+            <div class="writing-panel-icon">♫</div>
+
+            <div>
+                <h3 id="adminMusicFormTitle">افزودن آهنگ جدید</h3>
+                <p id="adminMusicFormDescription">
+                    اطلاعات آهنگ را وارد کن.
+                </p>
+            </div>
+        </div>
+
+        <form id="adminMusicForm">
+
+            <div class="admin-field">
+                <label for="adminMusicTitle">نام آهنگ</label>
+                <input
+                    type="text"
+                    id="adminMusicTitle"
+                    placeholder="مثلاً: شب آرام"
+                    maxlength="120"
+                    required
+                >
+            </div>
+
+            <div class="admin-field">
+                <label for="adminMusicArtist">نام خواننده</label>
+                <input
+                    type="text"
+                    id="adminMusicArtist"
+                    placeholder="نام خواننده"
+                    maxlength="100"
+                    required
+                >
+            </div>
+
+            <!-- انتخاب فایل موسیقی -->
+
+<div class="admin-field">
+
+    <label for="adminMusicFile">
+        انتخاب فایل موسیقی از کامپیوتر
+    </label>
+
+    <input
+        type="file"
+        id="adminMusicFile"
+        accept="audio/*,.mp3,.wav,.ogg,.m4a"
+    >
+
+    <small>
+        فایل موسیقی را مستقیماً از کامپیوتر انتخاب کن.
+    </small>
+
+    <p id="adminMusicFileName">
+        هنوز فایلی انتخاب نشده است.
+    </p>
+
+</div>
+
+
+<!-- مسیر دستی موسیقی -->
+
+<div class="admin-field">
+
+    <label for="adminMusicSrc">
+        مسیر فایل آهنگ
+    </label>
+
+    <input
+        type="text"
+        id="adminMusicSrc"
+        placeholder="assets/music/track4.mp3"
+    >
+
+    <small>
+        در صورت انتخاب فایل از کامپیوتر،
+        نیازی به وارد کردن مسیر دستی نیست.
+    </small>
+
+</div>
+
+            <!-- انتخاب تصویر کاور -->
+
+<div class="admin-field">
+
+    <label for="adminMusicCoverFile">
+        انتخاب تصویر کاور از کامپیوتر
+    </label>
+
+    <input
+        type="file"
+        id="adminMusicCoverFile"
+        accept="image/*"
+    >
+
+    <small>
+        تصویر دلخواه آهنگ را انتخاب کن.
+    </small>
+
+    <p id="adminMusicCoverFileName">
+        هنوز تصویری انتخاب نشده است.
+    </p>
+
+</div>
+
+
+<!-- مسیر دستی تصویر کاور -->
+
+<div class="admin-field">
+
+    <label for="adminMusicCover">
+        مسیر تصویر کاور
+    </label>
+
+    <input
+        type="text"
+        id="adminMusicCover"
+        placeholder="assets/music/covers/cover4.jpg"
+    >
+
+</div>
+
+            <div class="writing-form-actions">
+
+                <button
+                    type="button"
+                    id="adminCancelMusicEdit"
+                    class="admin-secondary-btn"
+                    hidden
+                >
+                    انصراف از ویرایش
+                </button>
+
+                <button
+                    type="submit"
+                    id="adminMusicSubmit"
+                    class="admin-primary-btn"
+                >
+                    افزودن آهنگ
+                </button>
+
+            </div>
+
+        </form>
+
+    </article>
+
+    <!-- پیش‌نمایش آهنگ -->
+    <article class="panel-card">
+
+        <div class="writing-panel-title">
+            <div class="writing-panel-icon">♫</div>
+
+            <div>
+                <h3>پیش‌نمایش آهنگ</h3>
+                <p>اطلاعات قبل از ثبت در رادیو</p>
+            </div>
+        </div>
+
+        <div class="admin-writing-item">
+
+            <h3 id="adminMusicPreviewTitle">
+                نام آهنگ
+            </h3>
+
+            <p id="adminMusicPreviewArtist">
+                نام خواننده
+            </p>
+
+            <p id="adminMusicPreviewSrc">
+                مسیر فایل آهنگ
+            </p>
+
+            <p id="adminMusicPreviewCover">
+                مسیر تصویر کاور
+            </p>
+<!-- پیش‌نمایش تصویر کاور -->
+
+<div class="admin-field">
+
+    <p>پیش‌نمایش کاور</p>
+
+    <img
+        id="adminMusicPreviewImage"
+        alt="تصویر کاور آهنگ"
+        hidden
+        style="
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 14px;
+            display: block;
+            margin: 15px auto;
+        "
+    >
+
+    <p id="adminMusicNoPreviewImage">
+        تصویری انتخاب نشده است.
+    </p>
+
+</div>
+
+
+<!-- پخش آزمایشی موسیقی -->
+
+<div class="admin-field">
+
+    <p>پخش آزمایشی آهنگ</p>
+
+    <audio
+        id="adminMusicPreviewAudio"
+        controls
+        preload="metadata"
+        style="width: 100%;"
+    ></audio>
+
+    <p id="adminMusicAudioStatus">
+        هنوز فایل موسیقی انتخاب نشده است.
+    </p>
+
+</div>
+        </div>
+
+    </article>
+
+    <!-- فهرست آهنگ‌ها -->
+    <article class="panel-card admin-writing-list-panel">
+
+        <div class="writing-list-header">
+
+            <div>
+                <h3>آهنگ‌های رادیو نجوا</h3>
+                <p>فهرست آهنگ‌های موجود در رادیو</p>
+            </div>
+
+            <div class="admin-writing-total">
+                <strong id="adminMusicTotal">۰</strong>
+                <span>آهنگ</span>
+            </div>
+
+        </div>
+
+        <!-- جست‌وجوی آهنگ -->
+        <div class="admin-field">
+            <label for="adminMusicSearch">
+                جست‌وجوی آهنگ
+            </label>
+
+            <input
+                type="search"
+                id="adminMusicSearch"
+                placeholder="نام آهنگ یا خواننده..."
+            >
+        </div>
+
+        <!-- فهرست -->
+        <div
+            id="adminMusicList"
+            class="admin-writing-list"
+        ></div>
+
+        <!-- فهرست خالی -->
+        <div
+            id="adminMusicEmpty"
+            class="admin-writing-empty"
+            hidden
+        >
+            <span>♫</span>
+            <h3>هنوز آهنگی ثبت نشده</h3>
+            <p>اولین آهنگ را اضافه کن.</p>
+        </div>
+
+        <!-- نتیجه جست‌وجو -->
+        <div
+            id="adminMusicNoResult"
+            class="admin-writing-empty"
+            hidden
+        >
+            <span>♫</span>
+            <h3>آهنگی پیدا نشد</h3>
+            <p>نام دیگری را جست‌وجو کن.</p>
+        </div>
+
+    </article>
+
+</section>
+
+
+       <!-- مدیریت کشف کن -->
+
+<section class="admin-page" id="discover">
+
+    <div class="section-heading">
+        <div>
+            <h2>مدیریت کشف کن</h2>
+            <p>
+                جمله‌ها و متن‌های کوتاه نجوا را
+                بنویس، ویرایش و مدیریت کن.
+            </p>
+        </div>
+    </div>
+
+    <!-- پیام عملیات -->
+
+    <div
+        id="adminDiscoverNotice"
+        class="admin-discover-notice"
+        role="status"
+        hidden
+    ></div>
+
+
+    <div class="writing-admin-grid">
+
+        <!-- فرم ثبت متن -->
+
+        <article class="panel-card">
+
+            <div class="writing-panel-title">
+
+                <div class="writing-panel-icon">
+                    ✧
+                </div>
+
+                <div>
+
+                    <h3 id="adminDiscoverFormTitle">
+                        متن جدید
+                    </h3>
+
+                    <p id="adminDiscoverFormDescription">
+                        یک جمله تازه به دنیای نجوا اضافه کن.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <form id="adminDiscoverForm">
+
+                <div class="admin-field">
+
+                    <label for="adminDiscoverText">
+                        متن جمله
+                    </label>
+
+                    <textarea
+                        id="adminDiscoverText"
+                        rows="7"
+                        maxlength="500"
+                        placeholder="بعضی حرف‌ها را فقط باید نوشت..."
+                        required
+                    ></textarea>
+
+                    <div class="writing-counter">
+
+                        <span id="adminDiscoverCharCount">
+                            ۰
+                        </span>
+
+                        از ۵۰۰ کاراکتر
+
+                    </div>
+
+                </div>
+
+
+                <div class="admin-field">
+
+                    <label for="adminDiscoverAuthor">
+                        نام نویسنده
+                    </label>
+
+                    <input
+                        type="text"
+                        id="adminDiscoverAuthor"
+                        maxlength="80"
+                        placeholder="نجوا"
+                    >
+
+                </div>
+
+
+                <div class="writing-form-actions">
+
+                    <button
+                        type="button"
+                        id="adminDiscoverCancel"
+                        class="admin-secondary-btn"
+                        hidden
+                    >
+                        انصراف از ویرایش
+                    </button>
+
+                    <button
+                        type="submit"
+                        id="adminDiscoverSubmit"
+                        class="admin-primary-btn"
+                    >
+                        ذخیره متن
+                    </button>
+
+                </div>
+
+            </form>
+
+        </article>
+
+
+        <!-- پیش‌نمایش متن -->
+
+        <article class="panel-card">
+
+            <div class="writing-panel-title">
+
+                <div class="writing-panel-icon">
+                    ❝
+                </div>
+
+                <div>
+
+                    <h3>پیش‌نمایش متن</h3>
+
+                    <p>
+                        قبل از ثبت، جمله‌ات را اینجا ببین.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="admin-writing-preview">
+
+                <span class="admin-category-tag">
+                    نجوا
+                </span>
+
+                <h3 id="adminDiscoverPreviewText">
+                    بعضی حرف‌ها را فقط باید نوشت...
+                </h3>
+
+                <div class="admin-preview-footer">
+
+                    <span id="adminDiscoverPreviewAuthor">
+                        نجوا
+                    </span>
+
+                    <span>
+                        پیش‌نمایش
+                    </span>
+
+                </div>
+
+            </div>
+
+        </article>
+
+    </div>
+
+
+    <!-- فهرست متن‌ها -->
+
+    <article class="panel-card admin-writing-list-panel">
+
+        <div class="writing-list-header">
+
+            <div>
+
+                <h3>متن‌های ثبت‌شده</h3>
+
+                <p>
+                    جمله‌هایی که به بخش کشف کن
+                    اضافه کرده‌ای.
+                </p>
+
+            </div>
+
+
+            <div class="admin-writing-total">
+
+                <strong id="adminDiscoverTotal">
+                    ۰
+                </strong>
+
+                <span>متن</span>
+
+            </div>
+
+        </div>
+
+
+        <!-- جست‌وجو -->
+
+        <div class="admin-writing-search">
+
+            <input
+                type="search"
+                id="adminDiscoverSearch"
+                placeholder="جست‌وجو در جمله‌ها..."
+            >
+
+        </div>
+
+
+        <!-- فهرست -->
+
+        <div
+            id="adminDiscoverList"
+            class="admin-writing-list"
+        ></div>
+
+
+        <!-- فهرست خالی -->
+
+        <div
+            id="adminDiscoverEmpty"
+            class="admin-writing-empty"
+            hidden
+        >
+
+            <span>✧</span>
+
+            <h3>هنوز متنی ثبت نشده</h3>
+
+            <p>
+                اولین جمله را اضافه کن تا این
+                بخش جان بگیرد.
+            </p>
+
+        </div>
+
+
+        <!-- نتیجه جست‌وجو -->
+
+        <div
+            id="adminDiscoverNoResult"
+            class="admin-writing-empty"
+            hidden
+        >
+
+            <span>⌕</span>
+
+            <h3>جمله‌ای پیدا نشد</h3>
+
+            <p>
+                عبارت دیگری را امتحان کن.
+            </p>
+
+        </div>
+
+    </article>
+
+</section>
+
+ <!-- مدیریت پیام‌های کاربران -->
+
+<section class="admin-page" id="messages">
+
+    <div class="section-heading">
+
+        <div>
+
+            <h2>صندوق پیام نجوا</h2>
+
+            <p>
+                حرف‌هایی که کاربران برای نجوا فرستاده‌اند.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- آمار پیام‌ها -->
+
+    <div class="stats-grid">
+
+        <article class="stat-card">
+
+            <div class="stat-icon">✉</div>
+
+            <div>
+
+                <p>کل پیام‌ها</p>
+
+                <h3 id="adminMessagesTotal">۰</h3>
+
+            </div>
+
+        </article>
+
+
+        <article class="stat-card">
+
+            <div class="stat-icon">●</div>
+
+            <div>
+
+                <p>خوانده‌نشده</p>
+
+                <h3 id="adminMessagesUnread">۰</h3>
+
+            </div>
+
+        </article>
+
+
+        <article class="stat-card">
+
+            <div class="stat-icon">✓</div>
+
+            <div>
+
+                <p>خوانده‌شده</p>
+
+                <h3 id="adminMessagesRead">۰</h3>
+
+            </div>
+
+        </article>
+
+    </div>
+
+
+    <!-- صندوق ورودی -->
+
+    <article class="panel-card admin-writing-list-panel">
+
+        <div class="writing-list-header">
+
+            <div>
+
+                <h3>پیام‌های دریافتی</h3>
+
+                <p>
+                    پیام‌های تازه و قبلی کاربران نجوا
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- جست‌وجو -->
+
+        <div class="admin-field">
+
+            <label for="adminMessagesSearch">
+                جست‌وجو در پیام‌ها
+            </label>
+
+            <input
+                type="search"
+                id="adminMessagesSearch"
+                placeholder="نام، ایمیل یا متن پیام..."
+            >
+
+        </div>
+
+
+        <!-- فیلتر پیام‌ها -->
+
+        <div class="admin-field">
+
+            <label for="adminMessagesFilter">
+                وضعیت پیام‌ها
+            </label>
+
+            <select id="adminMessagesFilter">
+
+                <option value="all">
+                    همه پیام‌ها
+                </option>
+
+                <option value="unread">
+                    خوانده‌نشده
+                </option>
+
+                <option value="read">
+                    خوانده‌شده
+                </option>
+
+            </select>
+
+        </div>
+
+
+        <!-- پیام عملیات -->
+
+        <div
+            id="adminMessagesNotice"
+            role="status"
+            hidden
+        ></div>
+
+
+        <!-- فهرست پیام‌ها -->
+
+        <div
+            id="adminMessagesList"
+            class="admin-writing-list"
+        ></div>
+
+
+        <!-- صندوق خالی -->
+
+        <div
+            id="adminMessagesEmpty"
+            class="admin-writing-empty"
+        >
+
+            <span>✉</span>
+
+            <h3>هنوز پیامی دریافت نشده</h3>
+
+            <p>
+                وقتی کسی برای نجوا بنویسد،
+                حرف‌هایش اینجا نمایش داده می‌شود.
+            </p>
+
+        </div>
+
+
+        <!-- نتیجه خالی -->
+
+        <div
+            id="adminMessagesNoResult"
+            class="admin-writing-empty"
+            hidden
+        >
+
+            <span>⌕</span>
+
+            <h3>پیامی پیدا نشد</h3>
+
+            <p>
+                عبارت یا وضعیت دیگری را امتحان کن.
+            </p>
+
+        </div>
+
+    </article>
+
+
+    <!-- نمایش کامل پیام -->
+
+    <article
+        class="panel-card"
+        id="adminMessageDetails"
+        hidden
+    >
+
+        <div class="writing-panel-title">
+
+            <div class="writing-panel-icon">
+                ✉
+            </div>
+
+            <div>
+
+                <h3>مشاهده پیام</h3>
+
+                <p>متن کامل پیام کاربر</p>
+
+            </div>
+
+        </div>
+
+
+        <div class="admin-writing-preview">
+
+            <h3 id="adminMessageSender">
+                نام فرستنده
+            </h3>
+
+            <p id="adminMessageEmail">
+                ایمیل
+            </p>
+
+            <p id="adminMessageDate">
+                تاریخ ارسال
+            </p>
+
+            <hr>
+
+            <p
+                id="adminMessageContent"
+                style="white-space: pre-wrap; overflow-wrap: anywhere;"
+            ></p>
+
+        </div>
+
+
+        <div class="writing-form-actions">
+
+            <button
+                type="button"
+                id="adminMessageClose"
+                class="admin-secondary-btn"
+            >
+                بستن پیام
+            </button>
+
+            <button
+                type="button"
+                id="adminMessageDelete"
+                class="admin-danger-btn"
+            >
+                حذف پیام
+            </button>
+
+        </div>
+
+    </article>
+
+</section>
+       <!-- =========================================
+     تنظیمات مدیریت نجوا
+========================================= -->
+
+<section class="admin-page" id="settings">
+
+    <!-- عنوان بخش -->
+
+    <div class="section-heading">
+
+        <div>
+
+            <h2>تنظیمات نجوا</h2>
+
+            <p>
+                دنیای کوچک نجوا را مطابق سلیقه خودت
+                مدیریت کن.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- پیام عملیات -->
+
+    <div
+        id="adminSettingsNotice"
+        class="admin-settings-notice"
+        role="status"
+        hidden
+    ></div>
+
+
+    <!-- فرم اصلی تنظیمات -->
+
+    <form id="adminSettingsForm">
+
+
+        <!-- 1. تنظیمات عمومی -->
+
+        <article class="panel-card">
+
+            <div class="writing-panel-title">
+
+                <div class="writing-panel-icon">
+                    ⚙
+                </div>
+
+                <div>
+
+                    <h3>تنظیمات عمومی سایت</h3>
+
+                    <p>
+                        هویت و اطلاعات اصلی نجوا
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="admin-field">
+
+                <label for="settingsSiteName">
+                    نام سایت
+                </label>
+
+                <input
+                    type="text"
+                    id="settingsSiteName"
+                    value="نجوا"
+                    maxlength="50"
+                    required
+                >
+
+            </div>
+
+
+            <div class="admin-field">
+
+                <label for="settingsSiteSlogan">
+                    شعار سایت
+                </label>
+
+                <input
+                    type="text"
+                    id="settingsSiteSlogan"
+                    value="مدیریت بحران فقط چای"
+                    maxlength="120"
+                >
+
+            </div>
+
+
+            <div class="admin-field">
+
+                <label for="settingsSiteDescription">
+                    توضیحات کوتاه سایت
+                </label>
+
+                <textarea
+                    id="settingsSiteDescription"
+                    rows="4"
+                    maxlength="300"
+                    placeholder="نجوا؛ گوشه‌ای کوچک برای نوشتن، شنیدن و آرام گرفتن..."
+                ></textarea>
+
+            </div>
+
+
+            <label class="najva-setting-switch">
+
+                <input
+                    type="checkbox"
+                    id="settingsWelcomeEnabled"
+                    checked
+                >
+
+                <span class="najva-switch-slider"></span>
+
+                <span class="najva-setting-switch-text">
+
+                    <strong>
+                        نمایش پیام خوش‌آمدگویی
+                    </strong>
+
+                    <small>
+                        امکان نمایش پیام خوش‌آمدگویی
+                        در صفحه اصلی
+                    </small>
+
+                </span>
+
+            </label>
+
+
+            <div class="admin-field">
+
+                <label for="settingsWelcomeText">
+                    متن پیام خوش‌آمدگویی
+                </label>
+
+                <textarea
+                    id="settingsWelcomeText"
+                    rows="3"
+                    maxlength="300"
+                    placeholder="به دنیای کوچک نجوا خوش آمدی..."
+                ></textarea>
+
+            </div>
+
+        </article>
+
+
+        <!-- 2. تنظیمات رادیو -->
+
+        <article class="panel-card">
+
+            <div class="writing-panel-title">
+
+                <div class="writing-panel-icon">
+                    ♫
+                </div>
+
+                <div>
+
+                    <h3>تنظیمات رادیو نجوا</h3>
+
+                    <p>
+                        مدیریت رفتار پخش‌کننده موسیقی
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <label class="najva-setting-switch">
+
+                <input
+                    type="checkbox"
+                    id="settingsRadioEnabled"
+                    checked
+                >
+
+                <span class="najva-switch-slider"></span>
+
+                <span class="najva-setting-switch-text">
+
+                    <strong>
+                        فعال بودن رادیو نجوا
+                    </strong>
+
+                    <small>
+                        امکان نمایش و استفاده از رادیو
+                    </small>
+
+                </span>
+
+            </label>
+
+
+            <label class="najva-setting-switch">
+
+                <input
+                    type="checkbox"
+                    id="settingsAutoplay"
+                >
+
+                <span class="najva-switch-slider"></span>
+
+                <span class="najva-setting-switch-text">
+
+                    <strong>
+                        پخش خودکار موسیقی
+                    </strong>
+
+                    <small>
+                        درخواست پخش هنگام ورود به رادیو؛
+                        مرورگر ممکن است آن را محدود کند.
+                    </small>
+
+                </span>
+
+            </label>
+
+
+            <div class="admin-field">
+
+                <label for="settingsDefaultVolume">
+
+                    صدای پیش‌فرض رادیو:
+
+                    <strong id="settingsVolumeValue">
+                        ۷۰٪
+                    </strong>
+
+                </label>
+
+                <input
+                    type="range"
+                    id="settingsDefaultVolume"
+                    min="0"
+                    max="100"
+                    step="5"
+                    value="70"
+                >
+
+            </div>
+
+        </article>
+
+
+        <!-- 3. تنظیمات ارتباط با ما -->
+
+        <article class="panel-card">
+
+            <div class="writing-panel-title">
+
+                <div class="writing-panel-icon">
+                    ✉
+                </div>
+
+                <div>
+
+                    <h3>تنظیمات ارتباط با ما</h3>
+
+                    <p>
+                        مدیریت دریافت پیام‌های کاربران
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <label class="najva-setting-switch">
+
+                <input
+                    type="checkbox"
+                    id="settingsContactEnabled"
+                    checked
+                >
+
+                <span class="najva-switch-slider"></span>
+
+                <span class="najva-setting-switch-text">
+
+                    <strong>
+                        دریافت پیام از کاربران
+                    </strong>
+
+                    <small>
+                        امکان ارسال پیام از طریق فرم
+                        ارتباط با ما
+                    </small>
+
+                </span>
+
+            </label>
+
+
+            <div class="admin-field">
+
+                <label for="settingsContactSuccess">
+
+                    پیام پس از ارسال موفق
+
+                </label>
+
+                <textarea
+                    id="settingsContactSuccess"
+                    rows="3"
+                    maxlength="250"
+                    placeholder="پیامت به نجوا رسید؛ ممنون که برایمان نوشتی ☕"
+                ></textarea>
+
+            </div>
+
+        </article>
+
+
+        <!-- 4. تنظیمات ظاهری -->
+
+        <article class="panel-card">
+
+            <div class="writing-panel-title">
+
+                <div class="writing-panel-icon">
+                    ◐
+                </div>
+
+                <div>
+
+                    <h3>تنظیمات ظاهری</h3>
+
+                    <p>
+                        رنگ و حال‌وهوای دنیای نجوا
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="admin-field">
+
+                <label for="settingsDefaultTheme">
+
+                    حالت پیش‌فرض سایت
+
+                </label>
+
+                <select id="settingsDefaultTheme">
+
+                    <option value="dark">
+                        حالت تاریک
+                    </option>
+
+                    <option value="light">
+                        حالت روشن
+                    </option>
+
+                </select>
+
+                <small>
+                    حالت اولیه برای مرورگری که
+                    انتخاب قبلی ندارد.
+                </small>
+
+            </div>
+
+
+            <div class="admin-field">
+
+                <label for="settingsAccentColor">
+
+                    رنگ تأکیدی سایت
+
+                </label>
+
+                <input
+                    type="color"
+                    id="settingsAccentColor"
+                    value="#c99b63"
+                >
+
+                <small>
+                    رنگ پیشنهادی اولیه نجوا؛
+                    طلایی گرم
+                </small>
+
+            </div>
+
+
+            <!-- پیش‌نمایش رنگ -->
+
+            <div class="najva-settings-color-preview">
+
+                <span id="settingsColorSample"></span>
+
+                <div>
+
+                    <strong>
+                        پیش‌نمایش رنگ
+                    </strong>
+
+                    <small id="settingsColorValue">
+                        #C99B63
+                    </small>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- 5. دکمه‌های اصلی تنظیمات -->
+
+        <article class="panel-card">
+
+            <div class="writing-panel-title">
+
+                <div class="writing-panel-icon">
+                    ✓
+                </div>
+
+                <div>
+
+                    <h3>ذخیره تنظیمات</h3>
+
+                    <p>
+                        تغییرات دلخواهت را برای نجوا
+                        ثبت کن.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="writing-form-actions">
+
+                <button
+                    type="button"
+                    id="settingsResetDefaults"
+                    class="admin-secondary-btn"
+                >
+                    بازگردانی پیش‌فرض‌ها
+                </button>
+
+
+                <button
+                    type="submit"
+                    id="settingsSaveButton"
+                    class="admin-primary-btn"
+                >
+                    ذخیره تنظیمات
+                </button>
+
+            </div>
+
+        </article>
+
+    </form>
+
+
+    <!-- 6. مدیریت نسخه پشتیبان -->
+
+    <article class="panel-card">
+
+        <div class="writing-panel-title">
+
+            <div class="writing-panel-icon">
+                ⛁
+            </div>
+
+            <div>
+
+                <h3>مدیریت نسخه پشتیبان</h3>
+
+                <p>
+                    محافظت از اطلاعات ذخیره‌شده نجوا
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <p class="najva-settings-description">
+
+            برای جلوگیری از ازدست‌رفتن اطلاعات،
+            می‌توانی از داده‌های ذخیره‌شده
+            نسخه پشتیبان تهیه کنی.
+
+        </p>
+
+
+        <div class="writing-form-actions">
+
+            <button
+                type="button"
+                id="settingsExportBackup"
+                class="admin-secondary-btn"
+            >
+                دریافت نسخه پشتیبان
+            </button>
+
+        </div>
+
+
+        <div class="admin-field">
+
+            <label for="settingsBackupFile">
+
+                انتخاب فایل نسخه پشتیبان
+
+            </label>
+
+            <input
+                type="file"
+                id="settingsBackupFile"
+                accept=".json,application/json"
+            >
+
+            <small>
+                فقط فایل پشتیبان معتبر نجوا
+                با فرمت JSON را انتخاب کن.
+            </small>
+
+        </div>
+
+
+        <div class="writing-form-actions">
+
+            <button
+                type="button"
+                id="settingsImportBackup"
+                class="admin-secondary-btn"
+            >
+                بازیابی نسخه پشتیبان
+            </button>
+
+        </div>
+
+        <small>
+            در این مرحله دکمه‌های پشتیبان هنوز
+            به سیستم ذخیره‌سازی متصل نشده‌اند.
+        </small>
+
+    </article>
+
+
+    <!-- 7. منطقه حساس -->
+
+    <article class="panel-card najva-settings-danger-zone">
+
+        <div class="writing-panel-title">
+
+            <div class="writing-panel-icon">
+                !
+            </div>
+
+            <div>
+
+                <h3>منطقه حساس</h3>
+
+                <p>
+                    عملیات مهم و غیرقابل بازگشت
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <p class="najva-settings-description">
+
+            حذف اطلاعات می‌تواند باعث ازدست‌رفتن
+            دائمی داده‌های محلی سایت شود.
+
+        </p>
+
+
+        <div class="writing-form-actions">
+
+            <button
+                type="button"
+                id="settingsClearData"
+                class="admin-danger-btn"
+            >
+                حذف اطلاعات نجوا
+            </button>
+
+        </div>
+
+        <small>
+            این دکمه فعلاً غیرفعال از نظر عملکرد است
+            و اطلاعاتی را حذف نمی‌کند.
+        </small>
+
+    </article>
+
+
+</section>
+
+<!-- پنجره تأیید حذف دلنوشته -->
+
+<div
+    id="adminDeleteModal"
+    class="admin-modal"
+    hidden
+>
+
+    <div
+        class="admin-modal-overlay"
+        data-close-delete
+    ></div>
+
+    <div
+        class="admin-modal-content"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="adminDeleteTitle"
+    >
+
+        <div class="admin-delete-icon">
+            !
+        </div>
+
+        <h3 id="adminDeleteTitle">
+            حذف دلنوشته
+        </h3>
+
+        <p>
+            آیا مطمئنی که می‌خواهی این دلنوشته را حذف کنی؟
+        </p>
+
+        <div
+            id="adminDeleteWritingName"
+            class="admin-delete-writing-name"
+        ></div>
+
+        <p class="admin-delete-warning">
+            این عملیات پس از تأیید قابل بازگشت نیست.
+        </p>
+
+        <div class="admin-modal-actions">
+
+            <button
+                type="button"
+                id="adminCancelDelete"
+                class="admin-secondary-btn"
+            >
+                انصراف
+            </button>
+
+            <button
+                type="button"
+                id="adminConfirmDelete"
+                class="admin-danger-btn"
+            >
+                بله، حذف کن
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+    <script src="js/admin.js"></script>
+
+</body>
+</html>

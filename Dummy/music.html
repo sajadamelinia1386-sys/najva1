@@ -1,0 +1,163 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>رادیو نجوا | موسیقی</title>
+    <link rel="stylesheet" href="css/music.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="logo">
+            <h1>نجوا</h1>
+            <p>مدیریت بحران فقط چای</p>
+        </div>
+
+        <nav>
+            <a href="index.html">خانه</a>
+            <a href="delneveshteh.html">دلنوشته‌ها</a>
+            <a href="explore.html">کشف کن</a>
+            <a href="music.html" class="active">موسیقی</a>
+            <a href="contact.html">ارتباط با ما</a>
+        </nav>
+
+        <button id="themeToggle" class="theme-button" type="button">
+            ☀
+        </button>
+    </header>
+
+    <main class="music-container">
+
+        <section class="music-intro">
+            <span>RADIO NAJVA</span>
+            <h2>بعضی آهنگ‌ها حرف می‌زنند...</h2>
+            <p>چای بریز، بنشین و کمی به موسیقی گوش بده.</p>
+        </section>
+
+        <section class="player-card">
+
+            <div class="cover-wrapper">
+                <img id="coverImage"
+                     src="assets/music/covers/cover1.jpg"
+                     alt="کاور آهنگ">
+
+                <div id="defaultCover" class="default-cover" hidden>
+                    ♫
+                </div>
+            </div>
+
+            <div class="track-info">
+                <h2 id="trackTitle">سایه‌ی عشق</h2>
+                <p id="trackArtist">هایده</p>
+            </div>
+
+            <audio id="audioPlayer" preload="metadata"></audio>
+
+            <div class="progress-section">
+                <input type="range"
+                       id="progressBar"
+                       min="0"
+                       max="100"
+                       value="0">
+
+                <div class="time-info">
+                    <span id="currentTime">0:00</span>
+                    <span id="duration">0:00</span>
+                </div>
+            </div>
+
+            <div class="player-controls">
+                <button id="shuffleBtn" type="button"
+                        title="پخش تصادفی">⤨</button>
+
+                <button id="prevBtn" type="button"
+                        title="آهنگ قبلی">⏮</button>
+
+                <button id="playBtn" class="play-button"
+                        type="button" title="پخش">▶</button>
+
+                <button id="nextBtn" type="button"
+                        title="آهنگ بعدی">⏭</button>
+
+                <button id="repeatBtn" type="button"
+                        title="تکرار">↻</button>
+            </div>
+
+            <div class="volume-section">
+                <button id="muteBtn" type="button">🔊</button>
+
+                <input type="range"
+                       id="volumeBar"
+                       min="0"
+                       max="100"
+                       value="80">
+            </div>
+
+            <p id="playerMessage"
+               class="player-message"></p>
+
+        </section>
+
+        <!-- ابزارهای جدید موسیقی -->
+
+        <section class="music-tools">
+
+            <div class="music-search">
+                <span>⌕</span>
+
+                <input type="text"
+                       id="musicSearch"
+                       placeholder="دنبال کدوم آهنگی؟">
+            </div>
+
+            <div class="music-filters">
+
+                <button id="allTracksBtn"
+                        class="filter-btn active"
+                        type="button">
+                    همه آهنگ‌ها
+                </button>
+
+                <button id="favoriteTracksBtn"
+                        class="filter-btn"
+                        type="button">
+                    ♡ موردعلاقه‌ها
+                </button>
+
+            </div>
+
+        </section>
+
+        <section class="playlist-section">
+
+            <div class="playlist-header">
+                <h2>لیست آهنگ‌ها</h2>
+                <span id="trackCount">۳ آهنگ</span>
+            </div>
+
+            <div id="playlist"></div>
+
+            <p id="emptyMusicMessage"
+               class="empty-music"
+               hidden>
+                چیزی برای نمایش پیدا نشد.
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>نجوا | مدیریت بحران فقط چای ☕</p>
+        <a href="https://t.me/o0Adamak0o">
+            کانال تلگرام نجوا
+        </a>
+    </footer>
+
+    <script src="js/music.js"></script>
+
+</body>
+</html>

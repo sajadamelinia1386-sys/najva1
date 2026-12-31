@@ -1,0 +1,194 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ارتباط با ما | Dummy Teahouse</title>
+    <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+
+    <header class="site-header">
+       <div class="logo">
+    <span class="logo-leaf">🌱</span>
+    <h1>𝒟𝓊𝓂𝓂𝓎</h1>
+    <span class="logo-subtitle">TEAHOUSE</span>
+</div>
+
+        <nav>
+            <a href="index.html">خانه</a>
+            <a href="delneveshteh.html">دلنوشته‌ها</a>
+            <a href="explore.html">کشف کن</a>
+            <a href="music.html">موسیقی</a>
+            <a href="contact.html" class="active">ارتباط با ما</a>
+        </nav>
+
+        <button id="themeToggle"
+                class="theme-button"
+                type="button"
+                aria-label="تغییر حالت روشن و تاریک">
+            ☀
+        </button>
+    </header>
+
+    <main class="contact-container">
+
+        <section class="contact-intro">
+            <span>یک فنجان حرف</span>
+            <h2>حرفی داری؟ می‌شنویم...</h2>
+            <p>
+                گاهی آدم فقط دلش می‌خواهد
+                حرفش جایی شنیده شود.
+            </p>
+        </section>
+
+        <section class="contact-info">
+
+            <article class="info-card">
+                <span class="info-icon">☕</span>
+                <h3>یک گوشه دنج</h3>
+                <p>
+                    نجوا جایی برای کلمات،
+                    موسیقی و کمی آرامش است.
+                </p>
+            </article>
+
+            <article class="info-card">
+                <span class="info-icon">✉</span>
+                <h3>برایمان بنویس</h3>
+                <p>
+                    پیشنهاد، انتقاد یا حرف دلت
+                    را با ما در میان بگذار.
+                </p>
+            </article>
+
+        </section>
+
+        <section class="contact-card">
+
+            <div class="form-heading">
+                <h2>نامه‌ای برای نجوا</h2>
+                <p>کلماتت اینجا ارزش شنیدن دارند.</p>
+            </div>
+
+            <form id="contactForm">
+
+                <div class="form-group">
+                    <label for="contactName">
+                        نام یا نام مستعار
+                    </label>
+
+                    <input
+                        id="contactName"
+                        type="text"
+                        maxlength="60"
+                        placeholder="مثلاً یک رهگذر"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="contactEmail">
+                        ایمیل (اختیاری)
+                    </label>
+
+                    <input
+                        id="contactEmail"
+                        type="email"
+                        maxlength="120"
+                        placeholder="example@email.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="contactSubject">
+                        موضوع پیام
+                    </label>
+
+                    <select id="contactSubject" required>
+                        <option value="">انتخاب کن</option>
+                        <option value="دلنوشته">
+                            ارسال دلنوشته
+                        </option>
+                        <option value="موسیقی">
+                            پیشنهاد موسیقی
+                        </option>
+                        <option value="انتقاد و پیشنهاد">
+                            انتقاد و پیشنهاد
+                        </option>
+                        <option value="مشکل سایت">
+                            گزارش مشکل سایت
+                        </option>
+                        <option value="سایر">
+                            سایر موارد
+                        </option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="contactMessage">
+                        حرف دلت
+                    </label>
+
+                    <textarea
+                        id="contactMessage"
+                        rows="7"
+                        maxlength="1000"
+                        placeholder="اینجا برای نوشتن توست..."
+                        required></textarea>
+
+                    <span id="characterCount"
+                          class="character-count">
+                        ۰ از ۱۰۰۰ حرف
+                    </span>
+                </div>
+
+                <button class="submit-button"
+                        type="submit">
+                    ثبت پیام
+                    <span>←</span>
+                </button>
+
+                <p id="formMessage"
+                   class="form-message"
+                   role="status"
+                   hidden></p>
+
+            </form>
+
+        </section>
+
+        <section class="telegram-card">
+
+            <div class="telegram-icon">✈</div>
+
+            <h2>نجوا در تلگرام</h2>
+
+            <p>
+                اگر خواستی بیشتر بخوانی،
+                چای تازه دم است...
+            </p>
+
+            <a href="https://t.me/o0Adamak0o"
+               target="_blank"
+               rel="noopener noreferrer">
+                رفتن به کانال تلگرام
+            </a>
+
+        </section>
+
+        <p class="contact-note">
+            نسخه آزمایشی: پیام‌ها فعلاً فقط
+            در مرورگر همین دستگاه ذخیره می‌شوند.
+        </p>
+
+    </main>
+
+    <footer>
+        <p>نجوا | مدیریت بحران فقط چای ☕</p>
+        <p>ساخته‌شده برای دوستداران کلمات</p>
+    </footer>
+
+    <script src="js/contact.js"></script>
+
+</body>
+</html>

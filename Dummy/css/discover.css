@@ -1,0 +1,1262 @@
+/* ==================================
+   NAJVA - DISCOVER PAGE
+================================== */
+
+
+/* رنگ‌های اختصاصی */
+
+:root {
+
+    --d-bg: #13231b;
+
+    --d-card: #1c3023;
+
+    --d-card-hover: #243b2a;
+
+    --d-text: #eee7d5;
+
+    --d-muted: #a6a99a;
+
+    --d-gold: #c4a66a;
+
+    --d-border: rgba(196,166,106,.22);
+
+    --d-shadow: rgba(0,0,0,.24);
+
+    --d-heart: #d58a83;
+
+}
+
+
+/* حالت روشن */
+
+body.light,
+body.light-mode,
+body.light-theme,
+body[data-theme="light"] {
+
+    --d-bg: #f3eee2;
+
+    --d-card: #faf5e9;
+
+    --d-card-hover: #fff9eb;
+
+    --d-text: #384737;
+
+    --d-muted: #777365;
+
+    --d-gold: #947342;
+
+    --d-border: rgba(120,95,52,.22);
+
+    --d-shadow: rgba(70,50,20,.10);
+
+    --d-heart: #ae655e;
+
+}
+
+
+/* ساختار اصلی */
+
+.discover-page {
+
+    width: min(1050px, 92%);
+
+    margin: auto;
+
+    padding: 55px 0 85px;
+
+    color: var(--d-text);
+
+}
+
+
+/* معرفی صفحه */
+
+.discover-hero {
+
+    position: relative;
+
+    text-align: center;
+
+    padding: 45px 15px 65px;
+
+    overflow: hidden;
+
+}
+
+
+.discover-hero::before {
+
+    content: "";
+
+    position: absolute;
+
+    width: 400px;
+
+    height: 400px;
+
+    left: 50%;
+
+    top: -180px;
+
+    transform: translateX(-50%);
+
+    background: radial-gradient(
+        circle,
+        rgba(196,166,106,.10),
+        transparent 70%
+    );
+
+    pointer-events: none;
+
+}
+
+
+.discover-kicker {
+
+    color: var(--d-gold);
+
+    font-size: 13px;
+
+    letter-spacing: .5px;
+
+}
+
+
+.discover-ornament {
+
+    margin: 18px 0;
+
+    color: var(--d-gold);
+
+    opacity: .65;
+
+    font-size: 14px;
+
+}
+
+
+.discover-hero h1 {
+
+    margin: 0 0 18px;
+
+    font-size: clamp(42px, 8vw, 76px);
+
+    line-height: 1.5;
+
+    font-weight: 800;
+
+    color: var(--d-text);
+
+}
+
+
+.discover-hero p {
+
+    max-width: 540px;
+
+    margin: auto;
+
+    color: var(--d-muted);
+
+    line-height: 2.2;
+
+    font-size: 15px;
+
+}
+
+
+/* بخش‌ها */
+
+.discovery-section {
+
+    margin-bottom: 85px;
+
+}
+
+
+.section-heading {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    margin-bottom: 16px;
+
+}
+
+
+.section-heading > div {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+}
+
+
+.section-heading h2 {
+
+    margin: 0;
+
+    font-size: clamp(19px, 4vw, 25px);
+
+    color: var(--d-text);
+
+}
+
+
+.section-number {
+
+    color: var(--d-gold);
+
+    font-size: 12px;
+
+    opacity: .65;
+
+}
+
+
+.section-symbol {
+
+    color: var(--d-gold);
+
+    font-size: 23px;
+
+}
+
+
+.section-description {
+
+    color: var(--d-muted);
+
+    font-size: 14px;
+
+    margin: 0 0 25px;
+
+    line-height: 1.9;
+
+}
+
+
+/* کارت اصلی نوشته */
+
+.featured-writing {
+
+    position: relative;
+
+    isolation: isolate;
+
+    min-height: 420px;
+
+    display: grid;
+
+    place-items: center;
+
+    padding: 35px;
+
+    overflow: hidden;
+
+    border: 1px solid var(--d-border);
+
+    border-radius: 22px;
+
+    background:
+
+        radial-gradient(
+            circle at 50% 30%,
+            rgba(196,166,106,.10),
+            transparent 60%
+        ),
+
+        var(--d-card);
+
+    box-shadow: 0 18px 55px var(--d-shadow);
+
+}
+
+
+.featured-writing::before {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 12px;
+
+    border: 1px solid var(--d-border);
+
+    border-radius: 15px;
+
+    pointer-events: none;
+
+    z-index: -1;
+
+}
+
+
+.featured-writing::after {
+
+    content: "❦";
+
+    position: absolute;
+
+    left: -12px;
+
+    bottom: -80px;
+
+    font-size: 280px;
+
+    color: var(--d-gold);
+
+    opacity: .035;
+
+    pointer-events: none;
+
+    z-index: -1;
+
+}
+
+
+.featured-inner {
+
+    position: relative;
+
+    width: min(100%, 650px);
+
+    text-align: center;
+
+    animation: discoverFade .55s ease both;
+
+}
+
+
+.featured-tag {
+
+    display: inline-block;
+
+    border: 1px solid var(--d-border);
+
+    border-radius: 30px;
+
+    padding: 5px 14px;
+
+    color: var(--d-gold);
+
+    font-size: 11px;
+
+}
+
+
+.quotation-mark {
+
+    height: 85px;
+
+    color: var(--d-gold);
+
+    font-family: Georgia, serif;
+
+    font-size: 100px;
+
+    line-height: 1.2;
+
+    opacity: .55;
+
+}
+
+
+.featured-text {
+
+    margin: 10px auto 25px;
+
+    color: var(--d-text);
+
+    font-size: clamp(20px, 4vw, 30px);
+
+    font-weight: 500;
+
+    line-height: 2.1;
+
+    white-space: pre-line;
+
+    overflow-wrap: anywhere;
+
+}
+
+
+.featured-author {
+
+    color: var(--d-muted);
+
+    font-size: 14px;
+
+}
+
+
+.featured-divider {
+
+    margin: 24px 0 18px;
+
+    color: var(--d-gold);
+
+    font-size: 13px;
+
+    opacity: .6;
+
+}
+
+
+.featured-actions {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 12px;
+
+}
+
+
+.discover-icon-button {
+
+    width: 42px;
+
+    height: 42px;
+
+    display: grid;
+
+    place-items: center;
+
+    border: 1px solid transparent;
+
+    border-radius: 50%;
+
+    background: transparent;
+
+    color: var(--d-muted);
+
+    cursor: pointer;
+
+    transition: .25s ease;
+
+}
+
+
+.discover-icon-button:hover {
+
+    color: var(--d-gold);
+
+    border-color: var(--d-border);
+
+    background: var(--d-card-hover);
+
+    transform: translateY(-3px);
+
+}
+
+
+.discover-icon-button svg {
+
+    width: 22px;
+
+    height: 22px;
+
+    fill: none;
+
+    stroke: currentColor;
+
+    stroke-width: 1.7;
+
+    stroke-linecap: round;
+
+    stroke-linejoin: round;
+
+}
+
+
+.discover-icon-button.liked {
+
+    color: var(--d-heart);
+
+}
+
+
+.discover-icon-button.liked svg {
+
+    fill: currentColor;
+
+}
+
+
+/* دکمه نوشته بعدی */
+
+.another-wrapper {
+
+    text-align: center;
+
+    margin-top: 25px;
+
+}
+
+
+.another-button {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 12px;
+
+    min-width: 190px;
+
+    padding: 12px 20px;
+
+    border: 1px solid var(--d-border);
+
+    border-radius: 30px;
+
+    background: var(--d-card);
+
+    color: var(--d-gold);
+
+    font: inherit;
+
+    font-size: 14px;
+
+    cursor: pointer;
+
+    transition: .25s ease;
+
+}
+
+
+.another-button:hover {
+
+    background: var(--d-card-hover);
+
+    border-color: var(--d-gold);
+
+    transform: translateY(-3px);
+
+}
+
+
+.another-button svg {
+
+    width: 21px;
+
+    height: 21px;
+
+    fill: none;
+
+    stroke: currentColor;
+
+    stroke-width: 1.6;
+
+    stroke-linecap: round;
+
+    stroke-linejoin: round;
+
+}
+
+
+.another-wrapper p {
+
+    margin-top: 15px;
+
+    color: var(--d-muted);
+
+    font-size: 12px;
+
+}
+
+
+/* کارت‌های کوچک */
+
+.discovery-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 18px;
+
+}
+
+
+.discovery-card {
+
+    display: flex;
+
+    flex-direction: column;
+
+    min-height: 225px;
+
+    padding: 22px;
+
+    border: 1px solid var(--d-border);
+
+    border-radius: 15px;
+
+    background:
+
+        radial-gradient(
+            circle at 10% 10%,
+            rgba(196,166,106,.05),
+            transparent 60%
+        ),
+
+        var(--d-card);
+
+    box-shadow: 0 8px 25px var(--d-shadow);
+
+    animation: discoverFade .4s ease both;
+
+    transition:
+        transform .25s ease,
+        border-color .25s ease,
+        background .25s ease;
+
+}
+
+
+.discovery-card:hover {
+
+    transform: translateY(-5px);
+
+    border-color: var(--d-gold);
+
+    background-color: var(--d-card-hover);
+
+}
+
+
+.discovery-card-text {
+
+    flex: 1;
+
+    margin: 0 0 18px;
+
+    color: var(--d-text);
+
+    font-size: 15px;
+
+    line-height: 2;
+
+    white-space: pre-line;
+
+    overflow-wrap: anywhere;
+
+}
+
+
+.discovery-card-author {
+
+    color: var(--d-muted);
+
+    font-size: 12px;
+
+    margin-bottom: 14px;
+
+}
+
+
+.discovery-card-actions {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 7px;
+
+    padding-top: 12px;
+
+    border-top: 1px solid var(--d-border);
+
+}
+
+
+.discovery-card-actions .discover-icon-button {
+
+    width: 34px;
+
+    height: 34px;
+
+}
+
+
+.discovery-card-actions .discover-icon-button svg {
+
+    width: 18px;
+
+    height: 18px;
+
+}
+
+
+.discovery-read-button {
+
+    margin-inline-start: auto;
+
+    color: var(--d-gold);
+
+}
+
+
+/* پسندیده‌ها */
+
+.favorite-count {
+
+    color: var(--d-gold);
+
+    font-size: 12px;
+
+    padding: 5px 12px;
+
+    border: 1px solid var(--d-border);
+
+    border-radius: 20px;
+
+}
+
+
+/* حالت خالی */
+
+.discovery-empty {
+
+    text-align: center;
+
+    padding: 42px 20px;
+
+    border: 1px dashed var(--d-border);
+
+    border-radius: 16px;
+
+    color: var(--d-muted);
+
+}
+
+
+.discovery-empty[hidden] {
+
+    display: none;
+
+}
+
+
+.empty-heart {
+
+    display: block;
+
+    font-size: 48px;
+
+    color: var(--d-gold);
+
+    opacity: .65;
+
+}
+
+
+.discovery-empty p {
+
+    margin: 10px 0;
+
+    font-size: 15px;
+
+    color: var(--d-text);
+
+}
+
+
+.discovery-empty span:last-child {
+
+    font-size: 12px;
+
+}
+
+
+/* جستجو */
+
+.discover-search-box {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    min-height: 58px;
+
+    padding: 0 15px;
+
+    border: 1px solid var(--d-border);
+
+    border-radius: 12px;
+
+    background: var(--d-card);
+
+    transition: border-color .25s ease;
+
+}
+
+
+.discover-search-box:focus-within {
+
+    border-color: var(--d-gold);
+
+}
+
+
+.discover-search-box svg {
+
+    width: 23px;
+
+    height: 23px;
+
+    flex-shrink: 0;
+
+    fill: none;
+
+    stroke: var(--d-gold);
+
+    stroke-width: 1.7;
+
+}
+
+
+.discover-search-box input {
+
+    flex: 1;
+
+    min-width: 0;
+
+    height: 54px;
+
+    border: none;
+
+    outline: none;
+
+    background: transparent;
+
+    color: var(--d-text);
+
+    font: inherit;
+
+    font-size: 14px;
+
+}
+
+
+.discover-search-box input::placeholder {
+
+    color: var(--d-muted);
+
+}
+
+
+.discover-search-box button {
+
+    border: none;
+
+    background: transparent;
+
+    color: var(--d-muted);
+
+    font-size: 25px;
+
+    cursor: pointer;
+
+}
+
+
+.search-results {
+
+    margin-top: 25px;
+
+}
+
+
+/* پایان صفحه */
+
+.discover-ending {
+
+    text-align: center;
+
+    padding: 20px 10px 10px;
+
+    color: var(--d-muted);
+
+}
+
+
+.discover-ending p {
+
+    line-height: 2;
+
+    font-size: 16px;
+
+}
+
+
+.discover-ending span {
+
+    color: var(--d-gold);
+
+    font-size: 12px;
+
+}
+
+
+/* پنجره مطالعه */
+
+.discover-dialog {
+
+    position: relative;
+
+    width: min(550px, 88%);
+
+    max-height: 80vh;
+
+    margin: auto;
+
+    padding: 40px;
+
+    overflow: auto;
+
+    border: 1px solid var(--d-border);
+
+    border-radius: 18px;
+
+    background: var(--d-card);
+
+    color: var(--d-text);
+
+    box-shadow: 0 20px 70px var(--d-shadow);
+
+    font: inherit;
+
+}
+
+
+.discover-dialog::backdrop {
+
+    background: rgba(5,12,8,.75);
+
+    backdrop-filter: blur(5px);
+
+}
+
+
+.discover-dialog-close {
+
+    position: absolute;
+
+    top: 10px;
+
+    left: 15px;
+
+    border: none;
+
+    background: transparent;
+
+    color: var(--d-muted);
+
+    font-size: 30px;
+
+    cursor: pointer;
+
+}
+
+
+.dialog-ornament {
+
+    display: block;
+
+    text-align: center;
+
+    color: var(--d-gold);
+
+    font-size: 30px;
+
+}
+
+
+.discover-dialog p {
+
+    margin: 25px 0;
+
+    color: var(--d-text);
+
+    line-height: 2.3;
+
+    font-size: 19px;
+
+    white-space: pre-line;
+
+    overflow-wrap: anywhere;
+
+}
+
+
+.discover-dialog > span:last-child {
+
+    color: var(--d-muted);
+
+    font-size: 13px;
+
+}
+
+
+/* پیام پایین صفحه */
+
+.discover-toast {
+
+    position: fixed;
+
+    bottom: 25px;
+
+    left: 50%;
+
+    transform: translate(-50%, 15px);
+
+    z-index: 1000;
+
+    padding: 12px 22px;
+
+    border: 1px solid var(--d-border);
+
+    border-radius: 10px;
+
+    background: var(--d-card);
+
+    color: var(--d-text);
+
+    box-shadow: 0 8px 25px var(--d-shadow);
+
+    font-size: 13px;
+
+    opacity: 0;
+
+    pointer-events: none;
+
+    transition: .25s ease;
+
+}
+
+
+.discover-toast.show {
+
+    opacity: 1;
+
+    transform: translate(-50%, 0);
+
+}
+
+
+/* پاورقی */
+
+.discover-footer {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    flex-wrap: wrap;
+
+    gap: 25px;
+
+    padding: 35px 5%;
+
+    border-top: 1px solid var(--d-border);
+
+}
+
+
+.discover-footer-logo {
+
+    color: var(--d-gold);
+
+    font-size: 25px;
+
+    font-weight: bold;
+
+    text-decoration: none;
+
+}
+
+
+.discover-footer p,
+
+.discover-footer > span {
+
+    color: var(--d-muted);
+
+    font-size: 12px;
+
+}
+
+
+.discover-footer-links {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 18px;
+
+}
+
+
+.discover-footer-links a,
+
+.discover-telegram {
+
+    color: var(--d-muted);
+
+    font-size: 13px;
+
+    text-decoration: none;
+
+}
+
+
+.discover-footer-links a:hover,
+
+.discover-telegram:hover {
+
+    color: var(--d-gold);
+
+}
+
+
+/* انیمیشن */
+
+@keyframes discoverFade {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(12px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+    }
+
+}
+
+
+/* تبلت */
+
+@media (max-width: 850px) {
+
+    .discovery-grid {
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+    }
+
+}
+
+
+/* موبایل */
+
+@media (max-width: 580px) {
+
+    .discover-page {
+
+        width: 92%;
+
+        padding-top: 30px;
+
+    }
+
+    .discover-hero {
+
+        padding: 30px 8px 45px;
+
+    }
+
+    .featured-writing {
+
+        min-height: 370px;
+
+        padding: 28px 20px;
+
+    }
+
+    .featured-text {
+
+        font-size: 21px;
+
+    }
+
+    .discovery-section {
+
+        margin-bottom: 65px;
+
+    }
+
+    .discovery-grid {
+
+        grid-template-columns: 1fr;
+
+        gap: 14px;
+
+    }
+
+    .discovery-card {
+
+        min-height: 190px;
+
+    }
+
+    .discover-dialog {
+
+        padding: 28px;
+
+    }
+
+}
+
+
+/* کاهش حرکت */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .featured-inner,
+
+    .discovery-card {
+
+        animation: none;
+
+    }
+
+    .another-button,
+
+    .discover-icon-button,
+
+    .discovery-card {
+
+        transition: none;
+
+    }
+
+}

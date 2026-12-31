@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="در Dummy Teahouse، میان کلمات گم شو و چیزی برای خودت پیدا کن.">
+
+    <meta
+        name="theme-color"
+        content="#13231b">
+
+    <title>کشف کن | Dummy Teahouse</title>
+
+    <!-- استایل اصلی سایت -->
+
+    <link
+        rel="stylesheet"
+        href="css/style.css">
+
+    <!-- استایل اختصاصی صفحه -->
+
+    <link
+        rel="stylesheet"
+        href="css/discover.css">
+
+    <link
+        rel="stylesheet"
+        href="css/discover-dummy-fix.css">
+
+</head>
+
+<body class="dummy-discover-page">
+
+    <!-- سربرگ -->
+
+    <header class="site-header">
+
+        <a
+            href="index.html"
+            class="logo"
+            aria-label="خانه Dummy Teahouse">
+
+            <span class="dummy-discover-leaf">
+                🌱
+            </span>
+
+            <span class="dummy-discover-brand">
+
+                <span class="dummy-discover-name">
+                    𝒟𝓊𝓀𝓀𝓎
+                </span>
+
+                <span class="dummy-discover-subtitle">
+                    TEAHOUSE
+                </span>
+
+            </span>
+
+        </a>
+
+
+        <!-- منوی سایت -->
+
+        <nav
+            class="main-nav"
+            aria-label="منوی اصلی">
+
+            <a href="index.html">
+                خانه
+            </a>
+
+            <a href="delneveshteh.html">
+                دل‌نوشته‌ها
+            </a>
+
+            <a
+                href="explore.html"
+                class="active"
+                aria-current="page">
+
+                کشف کن
+
+            </a>
+
+            <a href="music.html">
+                موسیقی
+            </a>
+
+            <a href="contact.html">
+                ارتباط
+            </a>
+
+        </nav>
+
+
+        <!-- دکمه تغییر حالت شب و روز -->
+
+        <button
+            id="themeToggle"
+            class="theme-toggle"
+            type="button"
+            title="تغییر حالت شب و روز"
+            aria-label="تغییر حالت روشن و تاریک">
+
+            ☾
+
+        </button>
+
+    </header>
+
+
+    <main class="discover-page">
+
+
+        <!-- معرفی صفحه -->
+
+        <section class="discover-hero">
+
+            <span class="discover-kicker">
+                هر کلمه، یک گوشه از دنیا
+            </span>
+
+            <div class="discover-ornament">
+                ───── ❦ ─────
+            </div>
+
+            <h1>
+                کمی گم شو...
+            </h1>
+
+            <p>
+                دوست من، قرار نیست همیشه بدانی
+                دنبال چه می‌گردی؛
+                بعضی چیزها را باید اتفاقی پیدا کرد.
+            </p>
+
+        </section>
+
+
+        <!-- نوشته اتفاقی -->
+
+        <section class="discovery-section">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="section-number">
+                        ۰۱
+                    </span>
+
+                    <h2>
+                        یک نوشته برای تو
+                    </h2>
+
+                </div>
+
+                <span class="section-symbol">
+                    ✦
+                </span>
+
+            </div>
+
+
+            <article class="featured-writing">
+
+                <div class="featured-inner">
+
+                    <span class="featured-tag">
+                        یک فنجان کلمه
+                    </span>
+
+                    <div class="quotation-mark">
+                        «
+                    </div>
+
+                    <p
+                        id="featuredText"
+                        class="featured-text"
+                        aria-live="polite">
+
+                    </p>
+
+                    <span
+                        id="featuredAuthor"
+                        class="featured-author">
+
+                    </span>
+
+                    <div class="featured-divider">
+                        ─── ❧ ───
+                    </div>
+
+
+                    <!-- دکمه‌های نوشته -->
+
+                    <div class="featured-actions">
+
+                        <button
+                            id="featuredLike"
+                            class="discover-icon-button"
+                            aria-label="پسندیدن نوشته">
+
+                            <svg viewBox="0 0 24 24">
+
+                                <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8z"/>
+
+                            </svg>
+
+                        </button>
+
+
+                        <button
+                            id="featuredCopy"
+                            class="discover-icon-button"
+                            aria-label="کپی نوشته">
+
+                            <svg viewBox="0 0 24 24">
+
+                                <rect
+                                    x="8"
+                                    y="8"
+                                    width="13"
+                                    height="13"
+                                    rx="2"/>
+
+                                <path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/>
+
+                            </svg>
+
+                        </button>
+
+
+                        <button
+                            id="featuredShare"
+                            class="discover-icon-button"
+                            aria-label="اشتراک‌گذاری نوشته">
+
+                            <svg viewBox="0 0 24 24">
+
+                                <circle cx="18" cy="5" r="3"/>
+
+                                <circle cx="6" cy="12" r="3"/>
+
+                                <circle cx="18" cy="19" r="3"/>
+
+                                <path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/>
+
+                            </svg>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- دکمه نوشته بعدی -->
+
+            <div class="another-wrapper">
+
+                <button
+                    id="anotherButton"
+                    class="another-button">
+
+                    <span>
+                        یک نوشته دیگر
+                    </span>
+
+                    <svg viewBox="0 0 24 24">
+
+                        <path d="M3 6h3c5 0 7 12 12 12h3"/>
+
+                        <path d="M17 14l4 4-4 4"/>
+
+                        <path d="M3 18h3c5 0 7-12 12-12h3"/>
+
+                        <path d="M17 2l4 4-4 4"/>
+
+                    </svg>
+
+                </button>
+
+                <p>
+                    شاید نوشته بعدی، همان چیزی باشد
+                    که دنبالش نبودی.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- نوشته‌های منتخب -->
+
+        <section class="discovery-section">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="section-number">
+                        ۰۲
+                    </span>
+
+                    <h2>
+                        از میان کلمات
+                    </h2>
+
+                </div>
+
+                <span class="section-symbol">
+                    ❦
+                </span>
+
+            </div>
+
+            <p class="section-description">
+
+                چند نوشته برای وقت‌هایی که
+                دلت کمی سکوت می‌خواهد.
+
+            </p>
+
+            <div
+                id="suggestionsContainer"
+                class="discovery-grid">
+
+            </div>
+
+        </section>
+
+
+        <!-- نوشته‌های پسندیده -->
+
+        <section class="discovery-section">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="section-number">
+                        ۰۳
+                    </span>
+
+                    <h2>
+                        گوشه محبوب تو
+                    </h2>
+
+                </div>
+
+                <span
+                    id="favoriteCount"
+                    class="favorite-count">
+
+                    ۰ نوشته
+
+                </span>
+
+            </div>
+
+            <p class="section-description">
+
+                نوشته‌هایی که دلت خواسته
+                کمی بیشتر بمانند.
+
+            </p>
+
+            <div
+                id="favoritesContainer"
+                class="discovery-grid">
+
+            </div>
+
+            <div
+                id="favoritesEmpty"
+                class="discovery-empty">
+
+                <span class="empty-heart">
+                    ♡
+                </span>
+
+                <p>
+                    هنوز نوشته‌ای اینجا جا خوش نکرده.
+                </p>
+
+                <span>
+                    هر نوشته‌ای را دوست داشتی،
+                    قلبش را لمس کن.
+                </span>
+
+            </div>
+
+        </section>
+
+
+        <!-- جستجوی نوشته‌ها -->
+
+        <section class="discovery-section search-section">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="section-number">
+                        ۰۴
+                    </span>
+
+                    <h2>
+                        دنبال یک کلمه؟
+                    </h2>
+
+                </div>
+
+                <span class="section-symbol">
+                    ⌕
+                </span>
+
+            </div>
+
+            <p class="section-description">
+
+                شاید میان نوشته‌های Dummy Teahouse،
+                کلمه‌ای منتظر تو باشد.
+
+            </p>
+
+            <div class="discover-search-box">
+
+                <svg viewBox="0 0 24 24">
+
+                    <circle
+                        cx="11"
+                        cy="11"
+                        r="7"/>
+
+                    <path d="M16 16l5 5"/>
+
+                </svg>
+
+                <input
+                    type="search"
+                    id="discoverSearch"
+                    placeholder="مثلاً دلتنگی، زندگی، سکوت..."
+                    aria-label="جستجو در Dummy Teahouse">
+
+                <button
+                    id="clearDiscoverSearch"
+                    aria-label="پاک کردن جستجو">
+
+                    ×
+
+                </button>
+
+            </div>
+
+
+            <!-- نتایج جستجو -->
+
+            <div
+                id="searchResults"
+                class="discovery-grid search-results">
+
+            </div>
+
+            <div
+                id="searchEmpty"
+                class="discovery-empty"
+                hidden>
+
+                <span class="empty-heart">
+                    ❧
+                </span>
+
+                <p>
+                    کلمه‌ای که نوشتی پیدا نشد.
+                </p>
+
+                <span>
+                    شاید با یک کلمه دیگر
+                    به نتیجه برسیم.
+                </span>
+
+            </div>
+
+        </section>
+
+
+        <!-- پایان صفحه -->
+
+        <section class="discover-ending">
+
+            <div class="discover-ornament">
+                ───── ❦ ─────
+            </div>
+
+            <p>
+                دنیا را نمی‌شود عوض کرد؛
+                اما می‌شود چای را تازه دم کرد.
+            </p>
+
+            <span>
+                مدیریت بحران فقط چای
+            </span>
+
+        </section>
+
+    </main>
+
+
+    <!-- پنجره مطالعه نوشته -->
+
+    <dialog
+        id="discoverDialog"
+        class="discover-dialog">
+
+        <button
+            id="discoverCloseDialog"
+            class="discover-dialog-close"
+            aria-label="بستن پنجره">
+
+            ×
+
+        </button>
+
+        <span class="dialog-ornament">
+            ❦
+        </span>
+
+        <p id="discoverDialogText"></p>
+
+        <span id="discoverDialogAuthor"></span>
+
+    </dialog>
+
+
+    <!-- پیام کوتاه -->
+
+    <div
+        id="discoverToast"
+        class="discover-toast"
+        role="status"
+        aria-live="polite">
+
+    </div>
+
+
+    <!-- پاورقی -->
+
+    <footer class="discover-footer">
+
+        <div>
+
+            <a
+                href="index.html"
+                class="discover-footer-logo"
+                dir="ltr">
+
+                🌱 𝒟𝓊𝓀𝓀𝓎 TEAHOUSE
+
+            </a>
+
+            <p>
+                مدیریت بحران فقط چای
+            </p>
+
+        </div>
+
+
+        <div class="discover-footer-links">
+
+            <a href="delneveshteh.html">
+                دل‌نوشته‌ها
+            </a>
+
+            <a href="music.html">
+                موسیقی
+            </a>
+
+            <a href="contact.html">
+                ارتباط
+            </a>
+
+        </div>
+
+
+        <a
+            href="https://t.me/o0Adamak0o"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="discover-telegram">
+
+            کانال تلگرام Dummy Teahouse
+
+        </a>
+
+        <span id="discoverYear"></span>
+
+    </footer>
+
+
+    <!-- فایل‌های جاوااسکریپت -->
+
+    <script src="js/app.js"></script>
+
+    <script src="js/writings.js"></script>
+
+    <script src="js/storage.js"></script>
+
+    <script src="js/discover.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#20382b">
+
+    <title>𝒟𝓊𝓂𝓂𝓎 🌱 | مدیریت بحران فقط چای</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <!-- نوار بالای سایت -->
+
+    <header class="header">
+
+     <a href="index.html" class="logo">
+
+    <span class="logo-icon">🌱</span>
+
+    <span class="brand-name">
+        <span>𝒟𝓊𝓂𝓂𝓎</span>
+        <small>TEAHOUSE</small>
+    </span>
+
+</a>
+
+        <nav class="navigation">
+
+            <a href="index.html" class="active">
+                خانه
+            </a>
+
+            <a href="delneveshteh.html">
+                دل‌نوشته‌ها
+            </a>
+
+            <a href="music.html">
+                موزیک‌ها
+            </a>
+
+            <a href="contact.html">
+                ارتباط با ما
+            </a>
+
+        </nav>
+
+        <button class="theme-button"
+                id="themeButton"
+                type="button"
+                aria-label="تغییر حالت روشن و تاریک">
+
+            ☀
+
+        </button>
+
+    </header>
+
+
+    <!-- صفحه اصلی -->
+
+    <main>
+
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <p class="welcome">
+                    به چایخانه‌ی کوچک ما خوش آمدی
+                </p>
+
+                <h1>
+                    مدیریت بحران
+                    <span>فقط چای</span>
+                </h1>
+
+                <p class="description">
+
+                    دوست من؛
+                    اینجا چای هست،
+                    موسیقی هست و کلماتی
+                    که شاید جایی برای گفتنشان
+                    نداشته باشی...
+
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="explore.html"
+                       class="primary-button">
+
+                        دل‌نوشته‌ها
+
+                    </a>
+
+                    <a href="https://t.me/o0Adamak0o"
+   class="telegram-button"
+   target="_blank"
+   rel="noopener noreferrer">
+
+    <svg width="19"
+         height="19"
+         viewBox="0 0 24 24"
+         fill="none">
+
+        <path
+            d="M22 3L2 11L9 14L12 21L22 3Z"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linejoin="round"/>
+
+        <path
+            d="M9 14L22 3"
+            stroke="currentColor"
+            stroke-width="1.8"/>
+
+    </svg>
+
+    چنل تلگرام
+
+</a>
+
+                </div>
+
+            </div>
+
+
+<!-- چایخانه متحرک -->
+
+<div class="tea-scene">
+
+    <div class="tea-halo"></div>
+
+    <svg class="tea-art"
+         viewBox="0 0 400 390"
+         xmlns="http://www.w3.org/2000/svg"
+         role="img"
+         aria-label="قوری قدیمی در حال ریختن چای داخل استکان">
+
+        <defs>
+
+            <!-- رنگ قوری -->
+
+            <linearGradient id="kettleGold"
+                            x1="0" y1="0"
+                            x2="1" y2="1">
+
+                <stop offset="0%"
+                      stop-color="#f2dfaa"/>
+
+                <stop offset="35%"
+                      stop-color="#b28a50"/>
+
+                <stop offset="70%"
+                      stop-color="#76542e"/>
+
+                <stop offset="100%"
+                      stop-color="#d2b477"/>
+
+            </linearGradient>
+
+
+            <!-- رنگ چای -->
+
+            <linearGradient id="teaColor"
+                            x1="0" y1="0"
+                            x2="0" y2="1">
+
+                <stop offset="0%"
+                      stop-color="#e3a04e"/>
+
+                <stop offset="100%"
+                      stop-color="#8c361d"/>
+
+            </linearGradient>
+
+
+            <!-- شیشه استکان -->
+
+            <linearGradient id="glassColor"
+                            x1="0" y1="0"
+                            x2="1" y2="0">
+
+                <stop offset="0%"
+                      stop-color="#f1e5c7"
+                      stop-opacity="0.35"/>
+
+                <stop offset="50%"
+                      stop-color="#f1e5c7"
+                      stop-opacity="0.08"/>
+
+                <stop offset="100%"
+                      stop-color="#f1e5c7"
+                      stop-opacity="0.45"/>
+
+            </linearGradient>
+
+
+            <!-- محدود کردن چای داخل استکان -->
+
+            <clipPath id="cupClip">
+
+                <path d="
+                    M157 218
+                    Q162 250 171 271
+                    Q163 291 173 312
+                    L229 312
+                    Q239 291 231 271
+                    Q240 250 245 218
+                    Z"/>
+
+            </clipPath>
+
+        </defs>
+
+
+        <!-- هاله نور -->
+
+        <ellipse cx="200"
+                 cy="350"
+                 rx="145"
+                 ry="18"
+                 fill="#000000"
+                 opacity="0.18"/>
+
+
+        <!-- بخار چای -->
+
+        <g class="svg-steam">
+
+            <path class="steam-line steam-one"
+                  d="M180 215
+                     C160 190 200 180 180 150"/>
+
+            <path class="steam-line steam-two"
+                  d="M200 210
+                     C220 185 180 175 200 140"/>
+
+            <path class="steam-line steam-three"
+                  d="M220 215
+                     C200 185 240 175 220 145"/>
+
+        </g>
+
+
+        <!-- قوری -->
+
+        <g class="kettle">
+
+            <!-- دسته قوری -->
+
+            <path d="
+                M91 100
+                C15 55 10 160 85 165"
+                fill="none"
+                stroke="#b69a65"
+                stroke-width="13"
+                stroke-linecap="round"/>
+
+            <path d="
+                M91 100
+                C20 60 20 155 85 165"
+                fill="none"
+                stroke="#665034"
+                stroke-width="5"
+                stroke-linecap="round"/>
+
+
+            <!-- لوله قوری -->
+
+            <path d="
+                M150 112
+                C177 115 188 125 205 120
+                L217 112
+                C207 145 184 155 155 149
+                Z"
+                fill="url(#kettleGold)"
+                stroke="#d1b477"
+                stroke-width="2"/>
+
+
+            <!-- بدنه قوری -->
+
+            <path d="
+                M76 93
+                C48 105 45 165 83 180
+                Q120 194 157 178
+                C192 161 183 105 157 93
+                Z"
+                fill="url(#kettleGold)"
+                stroke="#d2b77f"
+                stroke-width="2"/>
+
+
+            <!-- درب قوری -->
+
+            <path d="
+                M82 94
+                Q119 76 157 94
+                L151 103
+                Q119 91 88 103
+                Z"
+                fill="#c4a56b"
+                stroke="#e0c78d"
+                stroke-width="2"/>
+
+
+            <!-- دستگیره درب -->
+
+            <circle cx="119"
+                    cy="80"
+                    r="9"
+                    fill="url(#kettleGold)"
+                    stroke="#e4ce95"
+                    stroke-width="2"/>
+
+
+            <!-- تزئینات روی قوری -->
+
+            <path d="
+                M77 125
+                Q115 110 160 125"
+                fill="none"
+                stroke="#ead39c"
+                stroke-width="2"
+                opacity="0.7"/>
+
+            <path d="
+                M75 151
+                Q115 165 163 151"
+                fill="none"
+                stroke="#ead39c"
+                stroke-width="2"
+                opacity="0.7"/>
+
+            <circle cx="120"
+                    cy="140"
+                    r="10"
+                    fill="none"
+                    stroke="#ead39c"
+                    stroke-width="2"
+                    opacity="0.65"/>
+
+            <path d="
+                M120 131
+                L120 149
+                M111 140
+                L129 140"
+                stroke="#ead39c"
+                stroke-width="1.5"
+                opacity="0.65"/>
+
+        </g>
+
+
+        <!-- جریان چای -->
+
+        <path class="tea-stream"
+              d="M207 121
+                 C220 155 193 180 201 225"
+              fill="none"
+              stroke="url(#teaColor)"
+              stroke-width="5"
+              stroke-linecap="round"/>
+
+
+        <!-- نعلبکی -->
+
+        <ellipse cx="201"
+                 cy="322"
+                 rx="100"
+                 ry="22"
+                 fill="#e9dec1"
+                 stroke="#b8a17a"
+                 stroke-width="3"/>
+
+        <ellipse cx="201"
+                 cy="319"
+                 rx="75"
+                 ry="13"
+                 fill="none"
+                 stroke="#a68b60"
+                 stroke-width="1.5"/>
+
+
+        <!-- چای داخل استکان -->
+
+        <g clip-path="url(#cupClip)">
+
+            <rect class="tea-fill"
+                  x="150"
+                  y="224"
+                  width="105"
+                  height="100"
+                  fill="url(#teaColor)"/>
+
+        </g>
+
+
+        <!-- بدنه شیشه استکان -->
+
+        <path d="
+            M157 218
+            Q162 250 171 271
+            Q163 291 173 312
+            L229 312
+            Q239 291 231 271
+            Q240 250 245 218
+            Z"
+            fill="url(#glassColor)"
+            stroke="#e5d5ad"
+            stroke-width="3"/>
+
+
+        <!-- لبه استکان -->
+
+        <ellipse cx="201"
+                 cy="218"
+                 rx="44"
+                 ry="9"
+                 fill="#e0ad68"
+                 fill-opacity="0.35"
+                 stroke="#e5d5ad"
+                 stroke-width="2.5"/>
+
+
+        <!-- انعکاس نور شیشه -->
+
+        <path d="
+            M166 231
+            Q169 250 175 265
+            M176 280
+            Q172 292 178 303"
+            fill="none"
+            stroke="#ffffff"
+            stroke-opacity="0.55"
+            stroke-width="3"
+            stroke-linecap="round"/>
+
+
+        <!-- دسته استکان -->
+
+        <path d="
+            M240 242
+            C275 228 280 285 234 285"
+            fill="none"
+            stroke="#e5d5ad"
+            stroke-width="5"
+            stroke-opacity="0.75"/>
+
+    </svg>
+
+    <p class="tea-caption">
+        اول چای، بعد دنیا...
+    </p>
+
+</div>
+
+        <!-- بخش معرفی -->
+
+        <section class="about">
+
+            <p class="small-title">
+                چند کلمه از چایخانه
+            </p>
+
+            <h2>
+                بعضی حرف‌ها را باید
+                کنار یک استکان چای خواند.
+            </h2>
+
+            <p>
+
+                اینجا قرار نیست همه‌چیز
+                مرتب و بی‌نقص باشد.
+
+                گاهی چند کلمه،
+                یک موسیقی و یک استکان چای
+                برای مکثی کوتاه کافی‌اند.
+
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- پایین صفحه -->
+
+    <footer class="footer">
+
+        <p>𝒟𝓊𝓂𝓂𝓎 🌱</p>
+
+        <p>مدیریت بحران فقط چای</p>
+
+    </footer>
+
+
+<!-- تنظیمات مشترک نجوا -->
+<script src="js/settings.js"></script>
+
+<!-- عملکردهای اصلی خانه -->
+<script src="js/app.js"></script>
+
+</body>
+
+</html>
